@@ -6086,6 +6086,83 @@
  },
  {
   "day": "2026-11-30",
+  "session": "Afternoon",
+  "result": "OK - sandbox orders accepted",
+  "lines": [
+   "Connected to the live Upstox feed at 15:05:34.",
+   "Plan A account ₹5,08,637 → 1 lot(s) of IDEA FUT 29 DEC 26 (71,475 shares); last price ₹11.66.",
+   "15:20:00 Plan A limit buy: buy 71,475 IDEA FUT 29 DEC 26, limit ₹11.65 → accepted by the Upstox sandbox (328 ms)",
+   "Bought at ₹11.65 — limit 11.65 (1 paisa below 11.66) filled when it traded at 11.64."
+  ],
+  "raw": [
+   {
+    "t": "15:05:34.588",
+    "what": "feed",
+    "detail": "connected"
+   },
+   {
+    "t": "15:20:00.000",
+    "what": "plan",
+    "detail": {
+     "contract": "IDEA FUT 29 DEC 26",
+     "lot": 71475,
+     "lots": 1,
+     "equity_A": 508637,
+     "est_price": 11.66
+    }
+   },
+   {
+    "t": "15:20:00.328",
+    "what": "order_sent",
+    "detail": {
+     "label": "A-buy-limit",
+     "request": {
+      "quantity": 71475,
+      "product": "D",
+      "validity": "DAY",
+      "price": 11.65,
+      "tag": "vi-shadow-A-buy-limi",
+      "instrument_token": "NSE_FO|58992",
+      "order_type": "LIMIT",
+      "transaction_type": "BUY",
+      "disclosed_quantity": 0,
+      "trigger_price": 0.0,
+      "is_amo": false,
+      "slice": false
+     },
+     "status": "success",
+     "order_ids": [
+      "261130152000211"
+     ],
+     "ms": 328
+    }
+   },
+   {
+    "t": "15:20:07.735",
+    "what": "fill",
+    "detail": {
+     "leg": "A-buy",
+     "price": 11.65,
+     "qty": 71475,
+     "how": "limit 11.65 (1 paisa below 11.66) filled when it traded at 11.64"
+    }
+   },
+   {
+    "t": "15:20:09.968",
+    "what": "feed",
+    "detail": "closed (None, None)"
+   },
+   {
+    "t": "15:20:09.968",
+    "what": "feed_stats",
+    "detail": {
+     "messages": 687
+    }
+   }
+  ]
+ },
+ {
+  "day": "2026-11-30",
   "session": "Morning",
   "result": "OK - sandbox orders accepted",
   "lines": [
