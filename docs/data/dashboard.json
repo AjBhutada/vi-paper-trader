@@ -1,20 +1,20 @@
 {
- "updated": "27 Nov 2026 18:05 IST",
+ "updated": "30 Nov 2026 12:40 IST",
  "start_date": "2026-11-23",
  "start_c": "2026-11-25",
  "plans": {
   "A": {
    "start": 500000,
-   "now": 504148,
-   "pnl": 4148,
-   "ret_pct": 0.83,
-   "trades": 3,
-   "wins": 2,
-   "win_pct": 66.7,
-   "avg_net_rs": 1383,
-   "avg_net_bps": 16.1,
-   "median_net_bps": 36.3,
-   "best_rs": 3756,
+   "now": 508637,
+   "pnl": 8637,
+   "ret_pct": 1.73,
+   "trades": 4,
+   "wins": 3,
+   "win_pct": 75.0,
+   "avg_net_rs": 2159,
+   "avg_net_bps": 25.6,
+   "median_net_bps": 43.8,
+   "best_rs": 4488,
    "worst_rs": -2660,
    "max_dip_pct": -0.52
   },
@@ -35,28 +35,29 @@
   },
   "C": {
    "start": 500000,
-   "now": 507420,
-   "pnl": 7420,
-   "ret_pct": 1.48,
-   "trades": 1,
+   "now": 503516,
+   "pnl": 3516,
+   "ret_pct": 0.7,
+   "trades": 2,
    "wins": 1,
-   "win_pct": 100.0,
-   "avg_net_rs": 7420,
-   "avg_net_bps": 74.2,
+   "win_pct": 50.0,
+   "avg_net_rs": 1758,
+   "avg_net_bps": -30.9,
    "median_net_bps": 74.2,
    "best_rs": 7420,
-   "worst_rs": 7420,
-   "max_dip_pct": 0.0,
+   "worst_rs": -3904,
+   "max_dip_pct": -0.77,
    "stocks_traded": [
+    "GODFRYPHLP",
     "POLICYBZR"
    ]
   }
  },
  "combined": {
   "start": 1500000,
-  "now": 1511569,
-  "pnl": 11569,
-  "ret_pct": 0.77
+  "now": 1512153,
+  "pnl": 12153,
+  "ret_pct": 0.81
  },
  "plan_c": {
   "stocks": [
@@ -75,19 +76,9 @@
    "GODFRYPHLP"
   ],
   "rerank_due": "2027-05-25",
-  "last_c": "2026-11-27"
+  "last_c": "2026-11-30"
  },
- "open": {
-  "date": "2026-11-27",
-  "key": "NSE_FO|58992",
-  "symbol": "IDEA FUT 29 DEC 26",
-  "lot": 71475,
-  "lots": 1,
-  "qty": 71475,
-  "entry": 11.56,
-  "entry_time": "15:21:57",
-  "how": "limit 11.56 (1 paisa below 11.57) placed 15:20, filled 15:21:57 when it traded at 11.55"
- },
+ "open": null,
  "days": [
   {
    "date": "2026-11-23",
@@ -214,6 +205,42 @@
    "net_bps": "-31.9",
    "equity_after": "504148",
    "note": "bought: limit 11.66 not filled by 15:25; market: tick best ask at 15:25:04 (ask 11.67 x 71;475); sold: auction open"
+  },
+  {
+   "plan": "A overnight",
+   "date": "2026-11-27",
+   "instrument": "IDEA FUT 29 DEC 26",
+   "side": "long",
+   "qty": "71475",
+   "entry_time": "15:21:57",
+   "entry": "11.56",
+   "exit_date": "2026-11-30",
+   "exit_time": "09:15",
+   "exit": "11.63",
+   "gross_rs": "5003",
+   "charges_rs": "515",
+   "net_rs": "4488",
+   "net_bps": "54.3",
+   "equity_after": "508637",
+   "note": "bought: limit 11.56 (1 paisa below 11.57) placed 15:20; filled 15:21:57 when it traded at 11.55; sold: auction open"
+  },
+  {
+   "plan": "C gap-up basket",
+   "date": "2026-11-30",
+   "instrument": "GODFRYPHLP shares (MIS)",
+   "side": "short",
+   "qty": "156",
+   "entry_time": "09:15",
+   "entry": "1840.0",
+   "exit_date": "2026-11-30",
+   "exit_time": "09:20:00",
+   "exit": "1864.0763",
+   "gross_rs": "-3756",
+   "charges_rs": "149",
+   "net_rs": "-3904",
+   "net_bps": "-136.0",
+   "equity_after": "503516",
+   "note": "priority 13 of 13; gap +2.39% (prev 1797.0; limit 1833.00; auction 1840.0); size: 5% of its usual opening-minute value; covered: tick best ask at 09:20:00 (ask 1863.6 x 12); 92 beyond the visible depth priced one step (0.1) worse"
   }
  ],
  "reference": {
@@ -228,7 +255,7 @@
   "planc_5yr_compound_pct_per_year": 61.5,
   "_planc_note": "Plan C with the 2:2:1 rule: a fresh Rs 5 lakh in Jan-Nov 2026 with the last-12-months order -> +53%; about 5 trades a month; compounding from Jan 2022 about 61.5% a year (Rs 5 lakh -> Rs 51.9 lakh). The % is lower as the pot grows: each stock only takes so much money at the open. These use the final auction prices to choose stocks; the live bot must choose at 09:06:30."
  },
- "last_gap_pct": 0.0,
+ "last_gap_pct": 0.61,
  "rules": {
   "start_date": "2026-11-23",
   "underlying": "IDEA",
@@ -316,12 +343,12 @@
   "plans": {
    "A": {
     "start": 500000,
-    "now": 495576,
-    "pnl": -4424,
-    "ret_pct": -0.88,
-    "trades": 3,
-    "wins": 0,
-    "vs_paper_rs": -8572,
+    "now": 499350,
+    "pnl": -650,
+    "ret_pct": -0.13,
+    "trades": 4,
+    "wins": 1,
+    "vs_paper_rs": -9286,
     "missed": 0
    },
    "B": {
@@ -336,23 +363,24 @@
    },
    "C": {
     "start": 500000,
-    "now": 506307,
-    "pnl": 6307,
-    "ret_pct": 1.26,
-    "trades": 1,
+    "now": 502403,
+    "pnl": 2403,
+    "ret_pct": 0.48,
+    "trades": 2,
     "wins": 1,
     "vs_paper_rs": -1113,
     "missed": 0,
     "stocks_traded": [
+     "GODFRYPHLP",
      "POLICYBZR"
     ]
    }
   },
   "start_c": "2026-11-25",
   "combined": {
-   "now": 1501883,
-   "pnl": 1883,
-   "ret_pct": 0.13
+   "now": 1501753,
+   "pnl": 1753,
+   "ret_pct": 0.12
   },
   "compare": [
    {
@@ -457,20 +485,51 @@
    {
     "plan": "A",
     "date": "2026-11-27",
-    "exit_date": "",
+    "exit_date": "2026-11-30",
     "qty": 71475,
     "instrument": "IDEA FUT 29 DEC 26",
     "side": "long",
     "entry_time": "15:25",
-    "exit_time": null,
+    "exit_time": "09:15",
     "entry_how": "limit 11.55 not filled by 15:25; market buy at the best ask",
-    "exit_how": null,
+    "exit_how": "auction price (traded in the pre-open auction at 09:08:14)",
     "shadow_entry": 11.57,
-    "shadow_exit": null,
-    "orders": "buy: sent 15:20:00 (848 ms) \u2713 \u2192 cancelled 15:25:00 \u2192 sent 15:25:00 (240 ms) \u2713",
+    "shadow_exit": 11.63,
+    "orders": "buy: sent 15:20:00 (848 ms) \u2713 \u2192 cancelled 15:25:00 \u2192 sent 15:25:00 (240 ms) \u2713; sell: sent 09:00:05 (501 ms) \u2713",
+    "shadow_net": 3774,
+    "shadow_gross": 4289,
+    "shadow_charges": 515,
     "paper_entry": 11.56,
+    "paper_exit": 11.63,
+    "paper_net": 4488.0,
     "paper_qty": 71475,
-    "entry_gap_paise": 1.0
+    "diff_rs": -714,
+    "entry_gap_paise": 1.0,
+    "exit_gap_paise": 0.0
+   },
+   {
+    "plan": "C",
+    "date": "2026-11-30",
+    "exit_date": "2026-11-30",
+    "qty": 156,
+    "instrument": "GODFRYPHLP shares (MIS)",
+    "side": "short",
+    "entry_time": "09:15",
+    "exit_time": "09:20",
+    "exit_how": "market buy at the best asks at 09:20:00",
+    "shadow_entry": 1840.0,
+    "shadow_exit": 1864.0763,
+    "orders": "GODFRYPHLP short: sent 09:06:30 (287 ms) \u2713; cover: sent 09:20:00 (264 ms) \u2713",
+    "shadow_net": -3904,
+    "shadow_gross": -3756,
+    "shadow_charges": 148,
+    "paper_entry": 1840.0,
+    "paper_exit": 1864.0763,
+    "paper_net": -3904.0,
+    "paper_qty": 156,
+    "diff_rs": 0,
+    "entry_gap_paise": 0.0,
+    "exit_gap_paise": 0.0
    }
   ],
   "curve": [
@@ -491,17 +550,15 @@
     "A": 495576,
     "B": 500000,
     "C": 506307
+   },
+   {
+    "date": "2026-11-30",
+    "A": 499350,
+    "B": 500000,
+    "C": 502403
    }
   ],
-  "open": {
-   "date": "2026-11-27",
-   "qty": 71475,
-   "instrument": "IDEA FUT 29 DEC 26",
-   "entry": 11.57,
-   "entry_time": "15:25",
-   "side": "long",
-   "plan": "A"
-  },
-  "built": "2026-11-27 18:05"
+  "open": null,
+  "built": "2026-11-30 12:40"
  }
 }
