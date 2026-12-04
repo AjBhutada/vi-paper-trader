@@ -1,25 +1,15 @@
 {
  "start_date": "2026-11-23",
  "equity": {
-  "A": 519933.6786136585,
+  "A": 517974.9863993716,
   "B": 492816.94724513893,
   "C": 503516.03475053515
  },
- "last_morning": "2026-12-03",
+ "last_morning": "2026-12-04",
  "last_evening": "2026-12-03",
- "open": {
-  "date": "2026-12-03",
-  "key": "NSE_FO|58992",
-  "symbol": "IDEA FUT 29 DEC 26",
-  "lot": 71475,
-  "lots": 1,
-  "qty": 71475,
-  "entry": 12.0,
-  "entry_time": "15:25:00",
-  "how": "limit 11.97 not filled by 15:25; market: tick best ask at 15:25:00 (ask 12.0 x 214,425)"
- },
+ "open": null,
  "alerted": {},
- "last_run": "2026-12-03T18:05+05:30",
+ "last_run": "2026-12-04T12:40+05:30",
  "holidays": {
   "fetched": "2026-11-23",
   "days": [
@@ -67,10 +57,10 @@
    "lot": 36125
   }
  },
- "contracts_fetched": "2026-12-03",
- "_gap": 0.77,
+ "contracts_fetched": "2026-12-04",
+ "_gap": 0.17,
  "_btrade": false,
- "last_c": "2026-12-03",
+ "last_c": "2026-12-04",
  "start_c": "2026-11-25",
  "eq_keys": {
   "VMM": "NSE_EQ|INE01EA01019",
