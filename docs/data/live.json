@@ -332,8 +332,27 @@
    "shadow_gross": 5718,
    "shadow_charges": 531,
    "paper_entry": 11.96,
+   "paper_exit": 12.04,
+   "paper_net": 5187.0,
    "paper_qty": 71475,
-   "entry_gap_paise": 0.0
+   "diff_rs": 0,
+   "entry_gap_paise": 0.0,
+   "exit_gap_paise": 0.0
+  },
+  {
+   "plan": "A",
+   "date": "2026-12-07",
+   "exit_date": "",
+   "qty": 71475,
+   "instrument": "IDEA FUT 29 DEC 26",
+   "side": "long",
+   "entry_time": "15:20",
+   "exit_time": null,
+   "entry_how": "limit 12.14 (1 paisa below 12.15) filled when it traded at 12.13",
+   "exit_how": null,
+   "shadow_entry": 12.14,
+   "shadow_exit": null,
+   "orders": "buy: sent 15:20:00 (391 ms) ✓"
   }
  ],
  "curve": [
@@ -392,6 +411,14 @@
    "C": 502403
   }
  ],
- "open": null,
- "built": "2026-12-07 09:20"
+ "open": {
+  "date": "2026-12-07",
+  "qty": 71475,
+  "instrument": "IDEA FUT 29 DEC 26",
+  "entry": 12.14,
+  "entry_time": "15:20",
+  "side": "long",
+  "plan": "A"
+ },
+ "built": "2026-12-07 15:20"
 }
