@@ -19761,6 +19761,142 @@
  },
  {
   "day": "2026-12-09",
+  "session": "Afternoon",
+  "result": "OK - sandbox orders accepted",
+  "lines": [
+   "Connected to the live Upstox feed at 15:05:41.",
+   "Plan A account ₹5,19,236 → 1 lot(s) of IDEA FUT 29 DEC 26 (71,475 shares); last price ₹11.83.",
+   "15:20:00 Plan A limit buy: buy 71,475 IDEA FUT 29 DEC 26, limit ₹11.82 → accepted by the Upstox sandbox (714 ms)",
+   "15:25:00 Plan A market buy: buy 71,475 IDEA FUT 29 DEC 26, market order → accepted by the Upstox sandbox (222 ms)",
+   "Bought at ₹11.84 — limit 11.82 not filled by 15:25; market buy at the best ask."
+  ],
+  "raw": [
+   {
+    "t": "15:05:41.687",
+    "what": "feed",
+    "detail": "connected"
+   },
+   {
+    "t": "15:20:00.000",
+    "what": "plan",
+    "detail": {
+     "contract": "IDEA FUT 29 DEC 26",
+     "lot": 71475,
+     "lots": 1,
+     "equity_A": 519236,
+     "est_price": 11.83
+    }
+   },
+   {
+    "t": "15:20:00.713",
+    "what": "order_sent",
+    "detail": {
+     "label": "A-buy-limit",
+     "request": {
+      "quantity": 71475,
+      "product": "D",
+      "validity": "DAY",
+      "price": 11.82,
+      "tag": "vi-shadow-A-buy-limi",
+      "instrument_token": "NSE_FO|58992",
+      "order_type": "LIMIT",
+      "transaction_type": "BUY",
+      "disclosed_quantity": 0,
+      "trigger_price": 0.0,
+      "is_amo": false,
+      "slice": false
+     },
+     "status": "success",
+     "order_ids": [
+      "261209152000609"
+     ],
+     "ms": 714
+    }
+   },
+   {
+    "t": "15:25:00.354",
+    "what": "cancel_sent",
+    "detail": {
+     "label": "A-buy-limit",
+     "order_id": "261209152000609",
+     "status": "success",
+     "ms": 262
+    }
+   },
+   {
+    "t": "15:25:00.354",
+    "what": "quote",
+    "detail": {
+     "leg": "A-buy",
+     "best_ask": [
+      [
+       11.84,
+       1000650
+      ],
+      [
+       11.85,
+       1000650
+      ],
+      [
+       11.86,
+       2644575
+      ]
+     ],
+     "ltp": 11.84
+    }
+   },
+   {
+    "t": "15:25:00.576",
+    "what": "order_sent",
+    "detail": {
+     "label": "A-buy",
+     "request": {
+      "quantity": 71475,
+      "product": "D",
+      "validity": "DAY",
+      "price": 0.0,
+      "tag": "vi-shadow-A-buy",
+      "instrument_token": "NSE_FO|58992",
+      "order_type": "MARKET",
+      "transaction_type": "BUY",
+      "disclosed_quantity": 0,
+      "trigger_price": 0.0,
+      "is_amo": false,
+      "slice": false
+     },
+     "status": "success",
+     "order_ids": [
+      "261209152500474"
+     ],
+     "ms": 222
+    }
+   },
+   {
+    "t": "15:25:00.576",
+    "what": "fill",
+    "detail": {
+     "leg": "A-buy",
+     "price": 11.84,
+     "qty": 71475,
+     "how": "limit 11.82 not filled by 15:25; market buy at the best ask"
+    }
+   },
+   {
+    "t": "15:25:02.781",
+    "what": "feed",
+    "detail": "closed (None, None)"
+   },
+   {
+    "t": "15:25:02.782",
+    "what": "feed_stats",
+    "detail": {
+     "messages": 620
+    }
+   }
+  ]
+ },
+ {
+  "day": "2026-12-09",
   "session": "Morning",
   "result": "OK - sandbox orders accepted",
   "lines": [
