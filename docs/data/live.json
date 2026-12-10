@@ -2,10 +2,10 @@
  "plans": {
   "A": {
    "start": 500000,
-   "now": 509950,
-   "pnl": 9950,
-   "ret_pct": 1.99,
-   "trades": 11,
+   "now": 507283,
+   "pnl": 7283,
+   "ret_pct": 1.46,
+   "trades": 12,
    "wins": 5,
    "vs_paper_rs": -9286,
    "missed": 0
@@ -37,9 +37,9 @@
  },
  "start_c": "2026-11-25",
  "combined": {
-  "now": 1503054,
-  "pnl": 3054,
-  "ret_pct": 0.2
+  "now": 1500387,
+  "pnl": 387,
+  "ret_pct": 0.03
  },
  "compare": [
   {
@@ -392,17 +392,23 @@
   {
    "plan": "A",
    "date": "2026-12-09",
-   "exit_date": "",
+   "exit_date": "2026-12-10",
    "qty": 71475,
    "instrument": "IDEA FUT 29 DEC 26",
    "side": "long",
    "entry_time": "15:25",
-   "exit_time": null,
+   "exit_time": "09:15",
    "entry_how": "limit 11.82 not filled by 15:25; market buy at the best ask",
-   "exit_how": null,
+   "exit_how": "auction price (traded in the pre-open auction at 09:09:20)",
    "shadow_entry": 11.84,
-   "shadow_exit": null,
-   "orders": "buy: sent 15:20:00 (714 ms) ✓ → cancelled 15:25:00 → sent 15:25:00 (222 ms) ✓"
+   "shadow_exit": 11.81,
+   "orders": "buy: sent 15:20:00 (714 ms) ✓ → cancelled 15:25:00 → sent 15:25:00 (222 ms) ✓; sell: sent 09:00:05 (371 ms) ✓",
+   "shadow_net": -2667,
+   "shadow_gross": -2144,
+   "shadow_charges": 523,
+   "paper_entry": 11.83,
+   "paper_qty": 71475,
+   "entry_gap_paise": 1.0
   }
  ],
  "curve": [
@@ -471,16 +477,14 @@
    "A": 509950,
    "B": 490701,
    "C": 502403
+  },
+  {
+   "date": "2026-12-10",
+   "A": 507283,
+   "B": 490701,
+   "C": 502403
   }
  ],
- "open": {
-  "date": "2026-12-09",
-  "qty": 71475,
-  "instrument": "IDEA FUT 29 DEC 26",
-  "entry": 11.84,
-  "entry_time": "15:25",
-  "side": "long",
-  "plan": "A"
- },
- "built": "2026-12-09 15:25"
+ "open": null,
+ "built": "2026-12-10 09:20"
 }
