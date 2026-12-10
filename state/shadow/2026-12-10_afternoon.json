@@ -1,0 +1,128 @@
+{
+ "day": "2026-12-10",
+ "part": "afternoon",
+ "events": [
+  {
+   "t": "15:05:41.465",
+   "what": "feed",
+   "detail": "connected"
+  },
+  {
+   "t": "15:20:00.000",
+   "what": "plan",
+   "detail": {
+    "contract": "IDEA FUT 29 DEC 26",
+    "lot": 71475,
+    "lots": 1,
+    "equity_A": 517284,
+    "est_price": 11.87
+   }
+  },
+  {
+   "t": "15:20:00.377",
+   "what": "order_sent",
+   "detail": {
+    "label": "A-buy-limit",
+    "request": {
+     "quantity": 71475,
+     "product": "D",
+     "validity": "DAY",
+     "price": 11.86,
+     "tag": "vi-shadow-A-buy-limi",
+     "instrument_token": "NSE_FO|58992",
+     "order_type": "LIMIT",
+     "transaction_type": "BUY",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "status": "success",
+    "order_ids": [
+     "261210152000240"
+    ],
+    "ms": 378
+   }
+  },
+  {
+   "t": "15:25:00.465",
+   "what": "cancel_sent",
+   "detail": {
+    "label": "A-buy-limit",
+    "order_id": "261210152000240",
+    "status": "success",
+    "ms": 273
+   }
+  },
+  {
+   "t": "15:25:00.465",
+   "what": "quote",
+   "detail": {
+    "leg": "A-buy",
+    "best_ask": [
+     [
+      11.87,
+      786225
+     ],
+     [
+      11.88,
+      786225
+     ],
+     [
+      11.89,
+      1286550
+     ]
+    ],
+    "ltp": 11.87
+   }
+  },
+  {
+   "t": "15:25:00.726",
+   "what": "order_sent",
+   "detail": {
+    "label": "A-buy",
+    "request": {
+     "quantity": 71475,
+     "product": "D",
+     "validity": "DAY",
+     "price": 0.0,
+     "tag": "vi-shadow-A-buy",
+     "instrument_token": "NSE_FO|58992",
+     "order_type": "MARKET",
+     "transaction_type": "BUY",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "status": "success",
+    "order_ids": [
+     "261210152500601"
+    ],
+    "ms": 261
+   }
+  },
+  {
+   "t": "15:25:00.726",
+   "what": "fill",
+   "detail": {
+    "leg": "A-buy",
+    "price": 11.87,
+    "qty": 71475,
+    "how": "limit 11.86 not filled by 15:25; market buy at the best ask"
+   }
+  },
+  {
+   "t": "15:25:02.935",
+   "what": "feed",
+   "detail": "closed (None, None)"
+  },
+  {
+   "t": "15:25:02.936",
+   "what": "feed_stats",
+   "detail": {
+    "messages": 573
+   }
+  }
+ ]
+}
