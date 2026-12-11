@@ -19,7 +19,7 @@
   "how": "limit 11.76 not filled by 15:25; market: tick best ask at 15:25:02 (ask 11.78 x 857,700)"
  },
  "alerted": {},
- "last_run": "2026-12-11T16:05+05:30",
+ "last_run": "2026-12-11T18:05+05:30",
  "holidays": {
   "fetched": "2026-11-23",
   "days": [
