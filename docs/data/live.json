@@ -7,7 +7,7 @@
    "ret_pct": -0.51,
    "trades": 13,
    "wins": 5,
-   "vs_paper_rs": -10001,
+   "vs_paper_rs": -13573,
    "missed": 0
   },
   "B": {
@@ -432,8 +432,27 @@
    "shadow_gross": -9292,
    "shadow_charges": 520,
    "paper_entry": 11.87,
+   "paper_exit": 11.79,
+   "paper_net": -6240.0,
    "paper_qty": 71475,
-   "entry_gap_paise": 0.0
+   "diff_rs": -3572,
+   "entry_gap_paise": 0.0,
+   "exit_gap_paise": -5.0
+  },
+  {
+   "plan": "A",
+   "date": "2026-12-11",
+   "exit_date": "",
+   "qty": 71475,
+   "instrument": "IDEA FUT 29 DEC 26",
+   "side": "long",
+   "entry_time": "15:25",
+   "exit_time": null,
+   "entry_how": "limit 11.76 not filled by 15:25; market buy at the best ask",
+   "exit_how": null,
+   "shadow_entry": 11.78,
+   "shadow_exit": null,
+   "orders": "buy: sent 15:20:00 (903 ms) ✓ → cancelled 15:25:01 → sent 15:25:01 (308 ms) ✓"
   }
  ],
  "curve": [
@@ -516,6 +535,14 @@
    "C": 502403
   }
  ],
- "open": null,
- "built": "2026-12-11 09:30"
+ "open": {
+  "date": "2026-12-11",
+  "qty": 71475,
+  "instrument": "IDEA FUT 29 DEC 26",
+  "entry": 11.78,
+  "entry_time": "15:25",
+  "side": "long",
+  "plan": "A"
+ },
+ "built": "2026-12-11 15:25"
 }
