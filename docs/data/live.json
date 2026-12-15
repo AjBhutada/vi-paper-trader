@@ -2,20 +2,20 @@
  "plans": {
   "A": {
    "start": 500000,
-   "now": 500522,
-   "pnl": 522,
-   "ret_pct": 0.1,
-   "trades": 14,
-   "wins": 6,
+   "now": 527166,
+   "pnl": 27166,
+   "ret_pct": 5.43,
+   "trades": 15,
+   "wins": 7,
    "vs_paper_rs": -12858,
    "missed": 0
   },
   "B": {
    "start": 500000,
-   "now": 490701,
-   "pnl": -9299,
-   "ret_pct": -1.86,
-   "trades": 1,
+   "now": 444618,
+   "pnl": -55382,
+   "ret_pct": -11.08,
+   "trades": 2,
    "wins": 0,
    "vs_paper_rs": -2116,
    "missed": 0
@@ -37,9 +37,9 @@
  },
  "start_c": "2026-11-25",
  "combined": {
-  "now": 1493626,
-  "pnl": -6374,
-  "ret_pct": -0.42
+  "now": 1474187,
+  "pnl": -25813,
+  "ret_pct": -1.72
  },
  "compare": [
   {
@@ -467,17 +467,40 @@
   {
    "plan": "A",
    "date": "2026-12-14",
-   "exit_date": "",
+   "exit_date": "2026-12-15",
    "qty": 71475,
    "instrument": "IDEA FUT 29 DEC 26",
    "side": "long",
    "entry_time": "15:25",
-   "exit_time": null,
+   "exit_time": "09:15",
    "entry_how": "limit 11.25 not filled by 15:25; market buy at the best ask",
-   "exit_how": null,
+   "exit_how": "auction price (traded in the pre-open auction at 09:09:05)",
    "shadow_entry": 11.32,
-   "shadow_exit": null,
-   "orders": "buy: sent 15:20:00 (421 ms) ✓ → cancelled 15:25:00 → sent 15:25:00 (291 ms) ✓"
+   "shadow_exit": 11.7,
+   "orders": "buy: sent 15:20:00 (421 ms) ✓ → cancelled 15:25:00 → sent 15:25:00 (291 ms) ✓; sell: sent 09:00:05 (408 ms) ✓",
+   "shadow_net": 26644,
+   "shadow_gross": 27160,
+   "shadow_charges": 516,
+   "paper_entry": 11.32,
+   "paper_qty": 71475,
+   "entry_gap_paise": 0.0
+  },
+  {
+   "plan": "B",
+   "date": "2026-12-15",
+   "exit_date": "2026-12-15",
+   "qty": 215016,
+   "instrument": "IDEA shares (MIS)",
+   "side": "short",
+   "entry_time": "09:15",
+   "exit_time": "09:16",
+   "exit_how": "limit 11.83 (1 paisa below 11.84) filled when it traded at 11.81",
+   "shadow_entry": 11.62,
+   "shadow_exit": 11.83,
+   "orders": "short: sent 09:00:05 (274 ms) ✓; cover: sent 09:16:00 (358 ms) ✓",
+   "shadow_net": -46083,
+   "shadow_gross": -45153,
+   "shadow_charges": 930
   }
  ],
  "curve": [
@@ -564,16 +587,14 @@
    "A": 500522,
    "B": 490701,
    "C": 502403
+  },
+  {
+   "date": "2026-12-15",
+   "A": 527166,
+   "B": 444618,
+   "C": 502403
   }
  ],
- "open": {
-  "date": "2026-12-14",
-  "qty": 71475,
-  "instrument": "IDEA FUT 29 DEC 26",
-  "entry": 11.32,
-  "entry_time": "15:25",
-  "side": "long",
-  "plan": "A"
- },
- "built": "2026-12-14 15:25"
+ "open": null,
+ "built": "2026-12-15 09:20"
 }
