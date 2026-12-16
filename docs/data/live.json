@@ -507,8 +507,12 @@
    "shadow_gross": -5003,
    "shadow_charges": 512,
    "paper_entry": 11.61,
+   "paper_exit": 11.54,
+   "paper_net": -5515.0,
    "paper_qty": 71475,
-   "entry_gap_paise": 0.0
+   "diff_rs": 0,
+   "entry_gap_paise": 0.0,
+   "exit_gap_paise": 0.0
   },
   {
    "plan": "B",
@@ -545,6 +549,21 @@
    "paper_net": -9069.0,
    "orders": "live pick at 09:06:30: indicative ₹11.5 (+1.41%) was below the ₹11.57 limit",
    "missed": true
+  },
+  {
+   "plan": "A",
+   "date": "2026-12-16",
+   "exit_date": "",
+   "qty": 71475,
+   "instrument": "IDEA FUT 29 DEC 26",
+   "side": "long",
+   "entry_time": "15:25",
+   "exit_time": null,
+   "entry_how": "limit 11.21 not filled by 15:25; market buy at the best ask",
+   "exit_how": null,
+   "shadow_entry": 11.24,
+   "shadow_exit": null,
+   "orders": "buy: sent 15:20:00 (342 ms) ✓ → cancelled 15:25:00 → sent 15:25:00 (401 ms) ✓"
   }
  ],
  "curve": [
@@ -645,6 +664,14 @@
    "C": 502403
   }
  ],
- "open": null,
- "built": "2026-12-16 09:20"
+ "open": {
+  "date": "2026-12-16",
+  "qty": 71475,
+  "instrument": "IDEA FUT 29 DEC 26",
+  "entry": 11.24,
+  "entry_time": "15:25",
+  "side": "long",
+  "plan": "A"
+ },
+ "built": "2026-12-16 15:25"
 }
