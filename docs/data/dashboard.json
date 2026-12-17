@@ -1,19 +1,19 @@
 {
- "updated": "16 Dec 2026 18:05 IST",
+ "updated": "17 Dec 2026 12:40 IST",
  "start_date": "2026-11-23",
  "start_c": "2026-11-25",
  "plans": {
   "A": {
    "start": 500000,
-   "now": 534510,
-   "pnl": 34510,
-   "ret_pct": 6.9,
-   "trades": 16,
+   "now": 531867,
+   "pnl": 31867,
+   "ret_pct": 6.37,
+   "trades": 17,
    "wins": 9,
-   "win_pct": 56.2,
-   "avg_net_rs": 2157,
-   "avg_net_bps": 26.4,
-   "median_net_bps": 27.7,
+   "win_pct": 52.9,
+   "avg_net_rs": 1875,
+   "avg_net_bps": 22.9,
+   "median_net_bps": 2.4,
    "best_rs": 26644,
    "worst_rs": -6240,
    "max_dip_pct": -2.32
@@ -56,9 +56,9 @@
  },
  "combined": {
   "start": 1500000,
-  "now": 1476325,
-  "pnl": -23675,
-  "ret_pct": -1.58
+  "now": 1473683,
+  "pnl": -26317,
+  "ret_pct": -1.75
  },
  "plan_c": {
   "stocks": [
@@ -77,19 +77,9 @@
    "GODFRYPHLP"
   ],
   "rerank_due": "2027-05-25",
-  "last_c": "2026-12-16"
+  "last_c": "2026-12-17"
  },
- "open": {
-  "date": "2026-12-16",
-  "key": "NSE_FO|58992",
-  "symbol": "IDEA FUT 29 DEC 26",
-  "lot": 71475,
-  "lots": 1,
-  "qty": 71475,
-  "entry": 11.24,
-  "entry_time": "15:25:04",
-  "how": "limit 11.21 not filled by 15:25; market: tick best ask at 15:25:04 (ask 11.24 x 285,900)"
- },
+ "open": null,
  "days": [
   {
    "date": "2026-11-23",
@@ -691,6 +681,24 @@
    "net_bps": "-66.5",
    "equity_after": "534510",
    "note": "bought: limit 11.60 not filled by 15:25; market: tick best ask at 15:25:00 (ask 11.61 x 571;800); sold: auction open"
+  },
+  {
+   "plan": "A overnight",
+   "date": "2026-12-16",
+   "instrument": "IDEA FUT 29 DEC 26",
+   "side": "long",
+   "qty": "71475",
+   "entry_time": "15:25:04",
+   "entry": "11.24",
+   "exit_date": "2026-12-17",
+   "exit_time": "09:15",
+   "exit": "11.21",
+   "gross_rs": "-2144",
+   "charges_rs": "498",
+   "net_rs": "-2642",
+   "net_bps": "-32.9",
+   "equity_after": "531867",
+   "note": "bought: limit 11.21 not filled by 15:25; market: tick best ask at 15:25:04 (ask 11.24 x 285;900); sold: auction open"
   }
  ],
  "reference": {
@@ -793,12 +801,12 @@
   "plans": {
    "A": {
     "start": 500000,
-    "now": 521651,
-    "pnl": 21651,
-    "ret_pct": 4.33,
-    "trades": 16,
+    "now": 518294,
+    "pnl": 18294,
+    "ret_pct": 3.66,
+    "trades": 17,
     "wins": 7,
-    "vs_paper_rs": -12858,
+    "vs_paper_rs": -13573,
     "missed": 0
    },
    "B": {
@@ -828,9 +836,9 @@
   },
   "start_c": "2026-11-25",
   "combined": {
-   "now": 1468672,
-   "pnl": -31328,
-   "ret_pct": -2.09
+   "now": 1465315,
+   "pnl": -34685,
+   "ret_pct": -2.31
   },
   "compare": [
    {
@@ -1344,20 +1352,27 @@
    {
     "plan": "A",
     "date": "2026-12-16",
-    "exit_date": "",
+    "exit_date": "2026-12-17",
     "qty": 71475,
     "instrument": "IDEA FUT 29 DEC 26",
     "side": "long",
     "entry_time": "15:25",
-    "exit_time": null,
+    "exit_time": "09:15",
     "entry_how": "limit 11.21 not filled by 15:25; market buy at the best ask",
-    "exit_how": null,
+    "exit_how": "NO trade in the pre-open auction (last trade 17 Dec 09:15), so the market sell fills at 09:15:00 against the best bids [(11.2, 71475), (11.14, 71475), (11.01, 71475)]",
     "shadow_entry": 11.24,
-    "shadow_exit": null,
-    "orders": "buy: sent 15:20:00 (342 ms) \u2713 \u2192 cancelled 15:25:00 \u2192 sent 15:25:00 (401 ms) \u2713",
+    "shadow_exit": 11.2,
+    "orders": "buy: sent 15:20:00 (342 ms) \u2713 \u2192 cancelled 15:25:00 \u2192 sent 15:25:00 (401 ms) \u2713; sell: sent 09:00:05 (590 ms) \u2713",
+    "shadow_net": -3357,
+    "shadow_gross": -2859,
+    "shadow_charges": 498,
     "paper_entry": 11.24,
+    "paper_exit": 11.21,
+    "paper_net": -2642.0,
     "paper_qty": 71475,
-    "entry_gap_paise": 0.0
+    "diff_rs": -715,
+    "entry_gap_paise": 0.0,
+    "exit_gap_paise": -1.0
    }
   ],
   "curve": [
@@ -1456,17 +1471,15 @@
     "A": 521651,
     "B": 444618,
     "C": 502403
+   },
+   {
+    "date": "2026-12-17",
+    "A": 518294,
+    "B": 444618,
+    "C": 502403
    }
   ],
-  "open": {
-   "date": "2026-12-16",
-   "qty": 71475,
-   "instrument": "IDEA FUT 29 DEC 26",
-   "entry": 11.24,
-   "entry_time": "15:25",
-   "side": "long",
-   "plan": "A"
-  },
-  "built": "2026-12-16 18:05"
+  "open": null,
+  "built": "2026-12-17 12:40"
  }
 }
