@@ -1,25 +1,15 @@
 {
  "start_date": "2026-11-23",
  "equity": {
-  "A": 532798.4576975764,
+  "A": 525158.9408401464,
   "B": 447367.6735759103,
   "C": 494447.3972607517
  },
- "last_morning": "2026-12-18",
+ "last_morning": "2026-12-21",
  "last_evening": "2026-12-18",
- "open": {
-  "date": "2026-12-18",
-  "key": "NSE_FO|58992",
-  "symbol": "IDEA FUT 29 DEC 26",
-  "lot": 71475,
-  "lots": 1,
-  "qty": 71475,
-  "entry": 11.15,
-  "entry_time": "15:23:58",
-  "how": "limit 11.15 (1 paisa below 11.16) placed 15:20, filled 15:23:58 when it traded at 11.14"
- },
+ "open": null,
  "alerted": {},
- "last_run": "2026-12-18T18:05+05:30",
+ "last_run": "2026-12-21T12:40+05:30",
  "holidays": {
   "fetched": "2026-11-23",
   "days": [
@@ -67,10 +57,10 @@
    "lot": 36125
   }
  },
- "contracts_fetched": "2026-12-18",
- "_gap": 0.27,
+ "contracts_fetched": "2026-12-21",
+ "_gap": 0.0,
  "_btrade": false,
- "last_c": "2026-12-18",
+ "last_c": "2026-12-21",
  "start_c": "2026-11-25",
  "eq_keys": {
   "VMM": "NSE_EQ|INE01EA01019",
