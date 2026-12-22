@@ -1,0 +1,70 @@
+{
+ "day": "2026-12-22",
+ "part": "afternoon",
+ "events": [
+  {
+   "t": "15:05:37.695",
+   "what": "feed",
+   "detail": "connected"
+  },
+  {
+   "t": "15:20:00.000",
+   "what": "plan",
+   "detail": {
+    "contract": "IDEA FUT 25 JAN 27",
+    "lot": 36125,
+    "lots": 2,
+    "equity_A": 523240,
+    "est_price": 10.95
+   }
+  },
+  {
+   "t": "15:20:00.897",
+   "what": "order_sent",
+   "detail": {
+    "label": "A-buy-limit",
+    "request": {
+     "quantity": 72250,
+     "product": "D",
+     "validity": "DAY",
+     "price": 10.94,
+     "tag": "vi-shadow-A-buy-limi",
+     "instrument_token": "NSE_FO|55020",
+     "order_type": "LIMIT",
+     "transaction_type": "BUY",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "status": "success",
+    "order_ids": [
+     "261222152000773"
+    ],
+    "ms": 897
+   }
+  },
+  {
+   "t": "15:22:20.207",
+   "what": "fill",
+   "detail": {
+    "leg": "A-buy",
+    "price": 10.94,
+    "qty": 72250,
+    "how": "limit 10.94 (1 paisa below 10.95) filled when it traded at 10.93"
+   }
+  },
+  {
+   "t": "15:22:22.457",
+   "what": "feed",
+   "detail": "closed (None, None)"
+  },
+  {
+   "t": "15:22:22.458",
+   "what": "feed_stats",
+   "detail": {
+    "messages": 187
+   }
+  }
+ ]
+}
