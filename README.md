@@ -1,16 +1,16 @@
 # Vodafone Idea paper trader
 
 Three plans, Rs 5 lakh each, compounding: A and B on Vodafone Idea (VI), C on a basket of 13 stocks. **Paper trading only: no real orders.**
-Dashboard: https://ajbhutada.github.io/vi-paper-trader/  ·  updated 21 Dec 2026 18:05 IST
+Dashboard: https://ajbhutada.github.io/vi-paper-trader/  ·  updated 22 Dec 2026 12:40 IST
 
 | Plan | Start | Now | P&L | Return | Trades | Win rate | Avg / trade | Worst trade | Deepest dip |
 |---|---|---|---|---|---|---|---|---|---|
-| A Overnight futures | Rs 500,000 | Rs 525,159 | Rs +25,159 | +5.03% | 19 | 52.6% | Rs +1,324 | Rs -7,640 | -2.75% |
+| A Overnight futures | Rs 500,000 | Rs 523,240 | Rs +23,240 | +4.65% | 20 | 50.0% | Rs +1,162 | Rs -7,640 | -3.11% |
 | B Gap-up auction short | Rs 500,000 | Rs 447,368 | Rs -52,632 | -10.53% | 2 | 0.0% | Rs -26,316 | Rs -45,449 | -10.53% |
 | C Gap-up basket (13 stocks) | Rs 500,000 | Rs 494,447 | Rs -5,553 | -1.11% | 3 | 33.3% | Rs -1,851 | Rs -9,069 | -2.56% |
-| **All three** | Rs 1,500,000 | Rs 1,466,974 | Rs -33,026 | -2.20% | | | | | |
+| **All three** | Rs 1,500,000 | Rs 1,465,055 | Rs -34,945 | -2.33% | | | | | |
 
-Open overnight position: 1 lot(s) = 71,475 IDEA FUT 29 DEC 26 bought at 11.0200 on 2026-12-21
+Open overnight position: none
 
 Plan C starts 2026-11-25. Stocks in priority order: IDEA, VEDL, VMM, POLICYBZR, RELIANCE, PREMIERENE, ONGC, WAAREEENER, MAXHEALTH, VBL, TATASTEEL, BLUESTARCO, GODFRYPHLP.
 
