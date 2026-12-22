@@ -1,0 +1,1692 @@
+{
+ "day": "2026-12-22",
+ "part": "morning",
+ "events": [
+  {
+   "t": "08:40:50.589",
+   "what": "plan",
+   "detail": {
+    "prev_last": 10.97,
+    "B_limit": 11.08,
+    "B_qty": 201880,
+    "A_sell": {
+     "symbol": "IDEA FUT 29 DEC 26",
+     "qty": 71475
+    }
+   }
+  },
+  {
+   "t": "08:41:08.137",
+   "what": "c_plan",
+   "detail": {
+    "equity_C": 494447,
+    "pick_at": "09:06:30",
+    "stocks": [
+     {
+      "sym": "IDEA",
+      "prev": 10.97,
+      "limit": 11.19,
+      "open_value": 63178656
+     },
+     {
+      "sym": "VEDL",
+      "prev": 225.25,
+      "limit": 229.76,
+      "open_value": 69403821
+     },
+     {
+      "sym": "VMM",
+      "prev": 85.27,
+      "limit": 86.98,
+      "open_value": 11692473
+     },
+     {
+      "sym": "POLICYBZR",
+      "prev": 1243.5,
+      "limit": 1268.4,
+      "open_value": 53185481
+     },
+     {
+      "sym": "RELIANCE",
+      "prev": 1235.5,
+      "limit": 1260.3,
+      "open_value": 429721164
+     },
+     {
+      "sym": "PREMIERENE",
+      "prev": 693.2,
+      "limit": 707.1,
+      "open_value": 8486273
+     },
+     {
+      "sym": "ONGC",
+      "prev": 216.87,
+      "limit": 221.21,
+      "open_value": 32725087
+     },
+     {
+      "sym": "WAAREEENER",
+      "prev": 2000.0,
+      "limit": 2040.0,
+      "open_value": 24419891
+     },
+     {
+      "sym": "MAXHEALTH",
+      "prev": 1136.5,
+      "limit": 1159.3,
+      "open_value": 46374288
+     },
+     {
+      "sym": "VBL",
+      "prev": 428.0,
+      "limit": 436.6,
+      "open_value": 21692720
+     },
+     {
+      "sym": "TATASTEEL",
+      "prev": 160.91,
+      "limit": 164.13,
+      "open_value": 100389388
+     },
+     {
+      "sym": "BLUESTARCO",
+      "prev": 1689.6,
+      "limit": 1723.4,
+      "open_value": 7811943
+     },
+     {
+      "sym": "GODFRYPHLP",
+      "prev": 1629.9,
+      "limit": 1662.5,
+      "open_value": 6580309
+     }
+    ]
+   }
+  },
+  {
+   "t": "08:41:09.695",
+   "what": "feed",
+   "detail": "connected"
+  },
+  {
+   "t": "09:00:00.413",
+   "what": "preopen_status",
+   "detail": {
+    "status": "PRE_OPEN_START",
+    "updatedTime": "1797910200019"
+   }
+  },
+  {
+   "t": "09:00:05.000",
+   "what": "preopen_snapshot",
+   "detail": {
+    "NSE_FO|58992": {
+     "rx": 1797910203.4480228,
+     "ltp": 11.0,
+     "ltt": 1797848093000,
+     "cp": 11.01,
+     "iep": 11.0,
+     "ieq": null,
+     "bid": [
+      [
+       10.88,
+       71475
+      ]
+     ],
+     "ask": [
+      [
+       11.09,
+       71475
+      ],
+      [
+       11.15,
+       71475
+      ],
+      [
+       11.16,
+       142950
+      ],
+      [
+       11.17,
+       71475
+      ]
+     ],
+     "open": 11.0,
+     "vtt": null
+    },
+    "NSE_EQ|INE669E01016": {
+     "rx": 1797909069.9195814,
+     "ltp": 10.97,
+     "ltt": 1797848991381,
+     "cp": 11.05,
+     "iep": null,
+     "ieq": null,
+     "bid": [],
+     "ask": [
+      [
+       10.97,
+       1071
+      ]
+     ],
+     "open": 11.05,
+     "vtt": "258988098"
+    }
+   }
+  },
+  {
+   "t": "09:00:05.411",
+   "what": "order_sent",
+   "detail": {
+    "label": "A-sell",
+    "request": {
+     "quantity": 71475,
+     "product": "D",
+     "validity": "DAY",
+     "price": 0.0,
+     "tag": "vi-shadow-A-sell",
+     "instrument_token": "NSE_FO|58992",
+     "order_type": "MARKET",
+     "transaction_type": "SELL",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "status": "success",
+    "order_ids": [
+     "261222090005274"
+    ],
+    "ms": 411
+   }
+  },
+  {
+   "t": "09:00:05.695",
+   "what": "order_sent",
+   "detail": {
+    "label": "B-limit-short",
+    "request": {
+     "quantity": 201880,
+     "product": "I",
+     "validity": "DAY",
+     "price": 11.08,
+     "tag": "vi-shadow-B-limit-sh",
+     "instrument_token": "NSE_EQ|INE669E01016",
+     "order_type": "LIMIT",
+     "transaction_type": "SELL",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "status": "success",
+    "order_ids": [
+     "261222090005572"
+    ],
+    "ms": 284
+   }
+  },
+  {
+   "t": "09:03:00.000",
+   "what": "preopen_09:03:00",
+   "detail": {
+    "NSE_FO|58992": {
+     "ltp": 11.0,
+     "iep": 11.0,
+     "open": 11.0,
+     "ask": [
+      [
+       11.09,
+       71475
+      ],
+      [
+       11.14,
+       1000650
+      ],
+      [
+       11.15,
+       142950
+      ],
+      [
+       11.16,
+       142950
+      ]
+     ],
+     "bid": [
+      [
+       10.88,
+       71475
+      ]
+     ]
+    },
+    "NSE_EQ|INE669E01016": {
+     "ltp": 10.97,
+     "iep": 10.97,
+     "open": 10.97,
+     "ask": [
+      [
+       9.98,
+       8000
+      ],
+      [
+       10.3,
+       3200
+      ],
+      [
+       10.48,
+       10
+      ],
+      [
+       10.5,
+       20100
+      ]
+     ],
+     "bid": [
+      [
+       12.06,
+       1
+      ],
+      [
+       12.05,
+       1
+      ],
+      [
+       12.04,
+       1
+      ],
+      [
+       12.03,
+       1
+      ]
+     ]
+    },
+    "VEDL": {
+     "ltp": 225.25,
+     "iep": 225.25,
+     "ieq": "12870",
+     "open": 225.25
+    },
+    "MAXHEALTH": {
+     "ltp": 1136.5,
+     "iep": 1141.0,
+     "ieq": "630",
+     "open": 1141.0
+    },
+    "VBL": {
+     "ltp": 428.0,
+     "iep": 427.2,
+     "ieq": "953",
+     "open": 427.2
+    },
+    "TATASTEEL": {
+     "ltp": 160.91,
+     "iep": 161.75,
+     "ieq": "18908",
+     "open": 161.75
+    },
+    "PREMIERENE": {
+     "ltp": 693.2,
+     "iep": 694.0,
+     "ieq": "1965",
+     "open": 694.0
+    },
+    "GODFRYPHLP": {
+     "ltp": 1629.9,
+     "iep": 1619.9,
+     "ieq": "306",
+     "open": 1619.9
+    },
+    "WAAREEENER": {
+     "ltp": 2000.0,
+     "iep": 2000.0,
+     "ieq": "2581",
+     "open": 2000.0
+    },
+    "BLUESTARCO": {
+     "ltp": 1689.6,
+     "iep": 1689.6,
+     "ieq": "58",
+     "open": 1689.6
+    },
+    "POLICYBZR": {
+     "ltp": 1243.5,
+     "iep": 1249.0,
+     "ieq": "141",
+     "open": 1249.0
+    },
+    "RELIANCE": {
+     "ltp": 1235.5,
+     "iep": 1231.0,
+     "ieq": "13861",
+     "open": 1231.0
+    },
+    "ONGC": {
+     "ltp": 216.87,
+     "iep": 217.0,
+     "ieq": "6493",
+     "open": 217.0
+    },
+    "VMM": {
+     "ltp": 85.27,
+     "iep": 84.35,
+     "ieq": "22886",
+     "open": 84.35
+    }
+   }
+  },
+  {
+   "t": "09:05:00.000",
+   "what": "preopen_09:05:00",
+   "detail": {
+    "NSE_FO|58992": {
+     "ltp": 11.0,
+     "iep": 11.0,
+     "open": 11.0,
+     "ask": [
+      [
+       11.09,
+       142950
+      ],
+      [
+       11.14,
+       1000650
+      ],
+      [
+       11.15,
+       142950
+      ],
+      [
+       11.16,
+       142950
+      ]
+     ],
+     "bid": [
+      [
+       10.9,
+       71475
+      ],
+      [
+       10.88,
+       71475
+      ]
+     ]
+    },
+    "NSE_EQ|INE669E01016": {
+     "ltp": 10.97,
+     "iep": 10.97,
+     "open": 10.97,
+     "ask": [
+      [
+       9.98,
+       8000
+      ],
+      [
+       10.0,
+       3
+      ],
+      [
+       10.3,
+       3200
+      ],
+      [
+       10.48,
+       10
+      ]
+     ],
+     "bid": [
+      [
+       12.06,
+       1
+      ],
+      [
+       12.05,
+       1
+      ],
+      [
+       12.04,
+       1
+      ],
+      [
+       12.03,
+       1
+      ]
+     ]
+    },
+    "VEDL": {
+     "ltp": 225.25,
+     "iep": 224.1,
+     "ieq": "20388",
+     "open": 224.1
+    },
+    "MAXHEALTH": {
+     "ltp": 1136.5,
+     "iep": 1140.8,
+     "ieq": "943",
+     "open": 1140.8
+    },
+    "VBL": {
+     "ltp": 428.0,
+     "iep": 425.0,
+     "ieq": "1198",
+     "open": 425.0
+    },
+    "TATASTEEL": {
+     "ltp": 160.91,
+     "iep": 161.7,
+     "ieq": "27990",
+     "open": 161.7
+    },
+    "PREMIERENE": {
+     "ltp": 693.2,
+     "iep": 693.25,
+     "ieq": "1965",
+     "open": 693.25
+    },
+    "GODFRYPHLP": {
+     "ltp": 1629.9,
+     "iep": 1618.0,
+     "ieq": "373",
+     "open": 1618.0
+    },
+    "WAAREEENER": {
+     "ltp": 2000.0,
+     "iep": 2000.1,
+     "ieq": "3144",
+     "open": 2000.1
+    },
+    "BLUESTARCO": {
+     "ltp": 1689.6,
+     "iep": 1689.6,
+     "ieq": "89",
+     "open": 1689.6
+    },
+    "POLICYBZR": {
+     "ltp": 1243.5,
+     "iep": 1229.8,
+     "ieq": "1379",
+     "open": 1229.8
+    },
+    "RELIANCE": {
+     "ltp": 1235.5,
+     "iep": 1235.4,
+     "ieq": "33486",
+     "open": 1235.4
+    },
+    "ONGC": {
+     "ltp": 216.87,
+     "iep": 216.4,
+     "ieq": "10353",
+     "open": 216.4
+    },
+    "VMM": {
+     "ltp": 85.27,
+     "iep": 84.52,
+     "ieq": "23390",
+     "open": 84.52
+    }
+   }
+  },
+  {
+   "t": "09:05:00.484",
+   "what": "preopen_status",
+   "detail": {
+    "status": "PRE_OPEN_M_END",
+    "updatedTime": "1797910500123"
+   }
+  },
+  {
+   "t": "09:06:30.000",
+   "what": "preopen_09:06:30",
+   "detail": {
+    "NSE_FO|58992": {
+     "ltp": 11.0,
+     "iep": 11.0,
+     "open": 11.0,
+     "ask": [
+      [
+       11.09,
+       142950
+      ],
+      [
+       11.11,
+       71475
+      ],
+      [
+       11.12,
+       71475
+      ],
+      [
+       11.13,
+       71475
+      ]
+     ],
+     "bid": [
+      [
+       10.9,
+       71475
+      ],
+      [
+       10.88,
+       71475
+      ]
+     ]
+    },
+    "NSE_EQ|INE669E01016": {
+     "ltp": 10.97,
+     "iep": 11.0,
+     "open": 11.0,
+     "ask": [
+      [
+       9.98,
+       8000
+      ],
+      [
+       10.0,
+       3
+      ],
+      [
+       10.3,
+       3200
+      ],
+      [
+       10.43,
+       16883
+      ]
+     ],
+     "bid": [
+      [
+       12.06,
+       1
+      ],
+      [
+       12.05,
+       1
+      ],
+      [
+       12.04,
+       1
+      ],
+      [
+       12.03,
+       1
+      ]
+     ]
+    },
+    "VEDL": {
+     "ltp": 225.25,
+     "iep": 224.1,
+     "ieq": "21128",
+     "open": 224.1
+    },
+    "MAXHEALTH": {
+     "ltp": 1136.5,
+     "iep": 1139.9,
+     "ieq": "943",
+     "open": 1139.9
+    },
+    "VBL": {
+     "ltp": 428.0,
+     "iep": 425.0,
+     "ieq": "1585",
+     "open": 425.0
+    },
+    "TATASTEEL": {
+     "ltp": 160.91,
+     "iep": 161.8,
+     "ieq": "39462",
+     "open": 161.8
+    },
+    "PREMIERENE": {
+     "ltp": 693.2,
+     "iep": 695.95,
+     "ieq": "2343",
+     "open": 695.95
+    },
+    "GODFRYPHLP": {
+     "ltp": 1629.9,
+     "iep": 1617.0,
+     "ieq": "448",
+     "open": 1617.0
+    },
+    "WAAREEENER": {
+     "ltp": 2000.0,
+     "iep": 2010.0,
+     "ieq": "5175",
+     "open": 2010.0
+    },
+    "BLUESTARCO": {
+     "ltp": 1689.6,
+     "iep": 1706.8,
+     "ieq": "127",
+     "open": 1706.8
+    },
+    "POLICYBZR": {
+     "ltp": 1243.5,
+     "iep": 1230.3,
+     "ieq": "1586",
+     "open": 1230.3
+    },
+    "RELIANCE": {
+     "ltp": 1235.5,
+     "iep": 1235.5,
+     "ieq": "42040",
+     "open": 1235.5
+    },
+    "ONGC": {
+     "ltp": 216.87,
+     "iep": 216.4,
+     "ieq": "10739",
+     "open": 216.4
+    },
+    "VMM": {
+     "ltp": 85.27,
+     "iep": 84.3,
+     "ieq": "28632",
+     "open": 84.3
+    }
+   }
+  },
+  {
+   "t": "09:06:30.000",
+   "what": "c_pick",
+   "detail": {
+    "at": "09:06:30",
+    "equity_C": 494447,
+    "stocks": [
+     {
+      "sym": "IDEA",
+      "key": "NSE_EQ|INE669E01016",
+      "rank": 1,
+      "prev": 10.97,
+      "limit": 11.19,
+      "iep": 11.0,
+      "ieq": "1062218",
+      "iep_age_s": 1,
+      "gap_ind": 0.27,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "VEDL",
+      "key": "NSE_EQ|INE205A01025",
+      "rank": 2,
+      "prev": 225.25,
+      "limit": 229.76,
+      "iep": 224.1,
+      "ieq": "21128",
+      "iep_age_s": 1,
+      "gap_ind": -0.51,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "VMM",
+      "key": "NSE_EQ|INE01EA01019",
+      "rank": 3,
+      "prev": 85.27,
+      "limit": 86.98,
+      "iep": 84.3,
+      "ieq": "28632",
+      "iep_age_s": 1,
+      "gap_ind": -1.14,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "POLICYBZR",
+      "key": "NSE_EQ|INE417T01026",
+      "rank": 4,
+      "prev": 1243.5,
+      "limit": 1268.4,
+      "iep": 1230.3,
+      "ieq": "1586",
+      "iep_age_s": 0,
+      "gap_ind": -1.06,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "RELIANCE",
+      "key": "NSE_EQ|INE002A01018",
+      "rank": 5,
+      "prev": 1235.5,
+      "limit": 1260.3,
+      "iep": 1235.5,
+      "ieq": "42040",
+      "iep_age_s": 1,
+      "gap_ind": 0.0,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "PREMIERENE",
+      "key": "NSE_EQ|INE0BS701011",
+      "rank": 6,
+      "prev": 693.2,
+      "limit": 707.1,
+      "iep": 695.95,
+      "ieq": "2343",
+      "iep_age_s": 0,
+      "gap_ind": 0.4,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "ONGC",
+      "key": "NSE_EQ|INE213A01029",
+      "rank": 7,
+      "prev": 216.87,
+      "limit": 221.21,
+      "iep": 216.4,
+      "ieq": "10739",
+      "iep_age_s": 2,
+      "gap_ind": -0.22,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "WAAREEENER",
+      "key": "NSE_EQ|INE377N01017",
+      "rank": 8,
+      "prev": 2000.0,
+      "limit": 2040.0,
+      "iep": 2010.0,
+      "ieq": "5175",
+      "iep_age_s": 1,
+      "gap_ind": 0.5,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "MAXHEALTH",
+      "key": "NSE_EQ|INE027H01010",
+      "rank": 9,
+      "prev": 1136.5,
+      "limit": 1159.3,
+      "iep": 1139.9,
+      "ieq": "943",
+      "iep_age_s": 18,
+      "gap_ind": 0.3,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "VBL",
+      "key": "NSE_EQ|INE200M01039",
+      "rank": 10,
+      "prev": 428.0,
+      "limit": 436.6,
+      "iep": 425.0,
+      "ieq": "1585",
+      "iep_age_s": 3,
+      "gap_ind": -0.7,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "TATASTEEL",
+      "key": "NSE_EQ|INE081A01020",
+      "rank": 11,
+      "prev": 160.91,
+      "limit": 164.13,
+      "iep": 161.8,
+      "ieq": "39462",
+      "iep_age_s": 1,
+      "gap_ind": 0.55,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "BLUESTARCO",
+      "key": "NSE_EQ|INE472A01039",
+      "rank": 12,
+      "prev": 1689.6,
+      "limit": 1723.4,
+      "iep": 1706.8,
+      "ieq": "127",
+      "iep_age_s": 2,
+      "gap_ind": 1.02,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     },
+     {
+      "sym": "GODFRYPHLP",
+      "key": "NSE_EQ|INE260B01028",
+      "rank": 13,
+      "prev": 1629.9,
+      "limit": 1662.5,
+      "iep": 1617.0,
+      "ieq": "448",
+      "iep_age_s": 1,
+      "gap_ind": -0.79,
+      "preopen_value": null,
+      "signal": false,
+      "picked": false,
+      "why_not": null,
+      "qty": null,
+      "size_why": null
+     }
+    ]
+   }
+  },
+  {
+   "t": "09:07:00.000",
+   "what": "preopen_09:07:00",
+   "detail": {
+    "NSE_FO|58992": {
+     "ltp": 11.0,
+     "iep": 11.0,
+     "open": 11.0,
+     "ask": [
+      [
+       11.09,
+       142950
+      ],
+      [
+       11.11,
+       71475
+      ],
+      [
+       11.12,
+       71475
+      ],
+      [
+       11.13,
+       71475
+      ]
+     ],
+     "bid": [
+      [
+       10.9,
+       71475
+      ],
+      [
+       10.88,
+       71475
+      ]
+     ]
+    },
+    "NSE_EQ|INE669E01016": {
+     "ltp": 10.97,
+     "iep": 11.0,
+     "open": 11.0,
+     "ask": [
+      [
+       9.98,
+       8000
+      ],
+      [
+       10.0,
+       3
+      ],
+      [
+       10.3,
+       3200
+      ],
+      [
+       10.43,
+       10896
+      ]
+     ],
+     "bid": [
+      [
+       12.06,
+       1
+      ],
+      [
+       12.05,
+       1
+      ],
+      [
+       12.04,
+       1
+      ],
+      [
+       12.03,
+       1
+      ]
+     ]
+    },
+    "VEDL": {
+     "ltp": 225.25,
+     "iep": 224.1,
+     "ieq": "21702",
+     "open": 224.1
+    },
+    "MAXHEALTH": {
+     "ltp": 1136.5,
+     "iep": 1138.8,
+     "ieq": "943",
+     "open": 1138.8
+    },
+    "VBL": {
+     "ltp": 428.0,
+     "iep": 425.0,
+     "ieq": "1653",
+     "open": 425.0
+    },
+    "TATASTEEL": {
+     "ltp": 160.91,
+     "iep": 161.72,
+     "ieq": "25945",
+     "open": 161.72
+    },
+    "PREMIERENE": {
+     "ltp": 693.2,
+     "iep": 697.05,
+     "ieq": "2620",
+     "open": 697.05
+    },
+    "GODFRYPHLP": {
+     "ltp": 1629.9,
+     "iep": 1619.9,
+     "ieq": "452",
+     "open": 1619.9
+    },
+    "WAAREEENER": {
+     "ltp": 2000.0,
+     "iep": 2009.0,
+     "ieq": "4989",
+     "open": 2009.0
+    },
+    "BLUESTARCO": {
+     "ltp": 1689.6,
+     "iep": 1706.8,
+     "ieq": "127",
+     "open": 1706.8
+    },
+    "POLICYBZR": {
+     "ltp": 1243.5,
+     "iep": 1231.6,
+     "ieq": "1615",
+     "open": 1231.6
+    },
+    "RELIANCE": {
+     "ltp": 1235.5,
+     "iep": 1235.5,
+     "ieq": "48755",
+     "open": 1235.5
+    },
+    "ONGC": {
+     "ltp": 216.87,
+     "iep": 216.4,
+     "ieq": "10764",
+     "open": 216.4
+    },
+    "VMM": {
+     "ltp": 85.27,
+     "iep": 84.55,
+     "ieq": "29537",
+     "open": 84.55
+    }
+   }
+  },
+  {
+   "t": "09:07:50.000",
+   "what": "preopen_09:07:50",
+   "detail": {
+    "NSE_FO|58992": {
+     "ltp": 11.0,
+     "iep": 11.0,
+     "open": 11.0,
+     "ask": [
+      [
+       11.09,
+       142950
+      ],
+      [
+       11.11,
+       71475
+      ],
+      [
+       11.12,
+       71475
+      ],
+      [
+       11.13,
+       71475
+      ]
+     ],
+     "bid": [
+      [
+       10.9,
+       71475
+      ],
+      [
+       10.88,
+       71475
+      ]
+     ]
+    },
+    "NSE_EQ|INE669E01016": {
+     "ltp": 10.97,
+     "iep": 11.01,
+     "open": 11.01,
+     "ask": [
+      [
+       9.98,
+       8000
+      ],
+      [
+       10.0,
+       3
+      ],
+      [
+       10.3,
+       3200
+      ],
+      [
+       10.43,
+       11844
+      ]
+     ],
+     "bid": [
+      [
+       12.06,
+       1
+      ],
+      [
+       12.05,
+       1
+      ],
+      [
+       12.04,
+       1
+      ],
+      [
+       12.03,
+       1
+      ]
+     ]
+    },
+    "VEDL": {
+     "ltp": 225.25,
+     "iep": 224.11,
+     "ieq": "23571",
+     "open": 224.11
+    },
+    "MAXHEALTH": {
+     "ltp": 1136.5,
+     "iep": 1136.0,
+     "ieq": "1030",
+     "open": 1136.0
+    },
+    "VBL": {
+     "ltp": 428.0,
+     "iep": 425.0,
+     "ieq": "1675",
+     "open": 425.0
+    },
+    "TATASTEEL": {
+     "ltp": 160.91,
+     "iep": 161.49,
+     "ieq": "34549",
+     "open": 161.49
+    },
+    "PREMIERENE": {
+     "ltp": 693.2,
+     "iep": 697.05,
+     "ieq": "3996",
+     "open": 697.05
+    },
+    "GODFRYPHLP": {
+     "ltp": 1629.9,
+     "iep": 1620.0,
+     "ieq": "453",
+     "open": 1620.0
+    },
+    "WAAREEENER": {
+     "ltp": 2000.0,
+     "iep": 2009.9,
+     "ieq": "5631",
+     "open": 2009.9
+    },
+    "BLUESTARCO": {
+     "ltp": 1689.6,
+     "iep": 1689.6,
+     "ieq": "269",
+     "open": 1689.6
+    },
+    "POLICYBZR": {
+     "ltp": 1243.5,
+     "iep": 1235.1,
+     "ieq": "1634",
+     "open": 1235.1
+    },
+    "RELIANCE": {
+     "ltp": 1235.5,
+     "iep": 1235.5,
+     "ieq": "73543",
+     "open": 1235.5
+    },
+    "ONGC": {
+     "ltp": 216.87,
+     "iep": 216.4,
+     "ieq": "10730",
+     "open": 216.4
+    },
+    "VMM": {
+     "ltp": 85.27,
+     "iep": 84.6,
+     "ieq": "40788",
+     "open": 84.6
+    }
+   }
+  },
+  {
+   "t": "09:08:30.000",
+   "what": "preopen_09:08:30",
+   "detail": {
+    "NSE_FO|58992": {
+     "ltp": 11.0,
+     "iep": null,
+     "open": 11.0,
+     "ask": [
+      [
+       11.05,
+       71475
+      ],
+      [
+       11.09,
+       142950
+      ],
+      [
+       11.11,
+       71475
+      ],
+      [
+       11.12,
+       71475
+      ],
+      [
+       11.13,
+       71475
+      ]
+     ],
+     "bid": [
+      [
+       10.9,
+       71475
+      ],
+      [
+       10.88,
+       71475
+      ]
+     ]
+    },
+    "NSE_EQ|INE669E01016": {
+     "ltp": 10.97,
+     "iep": 10.99,
+     "open": 10.99,
+     "ask": [
+      [
+       9.98,
+       8000
+      ],
+      [
+       10.0,
+       3
+      ],
+      [
+       10.3,
+       3200
+      ],
+      [
+       10.43,
+       15423
+      ]
+     ],
+     "bid": [
+      [
+       12.06,
+       1
+      ],
+      [
+       12.05,
+       1
+      ],
+      [
+       12.04,
+       1
+      ],
+      [
+       12.03,
+       1
+      ]
+     ]
+    },
+    "VEDL": {
+     "ltp": 225.25,
+     "iep": 224.38,
+     "ieq": "28462",
+     "open": 224.38
+    },
+    "MAXHEALTH": {
+     "ltp": 1136.5,
+     "iep": 1134.2,
+     "ieq": "1138",
+     "open": 1134.2
+    },
+    "VBL": {
+     "ltp": 428.0,
+     "iep": 425.75,
+     "ieq": "1905",
+     "open": 425.75
+    },
+    "TATASTEEL": {
+     "ltp": 160.91,
+     "iep": 161.13,
+     "ieq": "34865",
+     "open": 161.13
+    },
+    "PREMIERENE": {
+     "ltp": 693.2,
+     "iep": 697.4,
+     "ieq": "7988",
+     "open": 697.4
+    },
+    "GODFRYPHLP": {
+     "ltp": 1629.9,
+     "iep": 1620.0,
+     "ieq": "453",
+     "open": 1620.0
+    },
+    "WAAREEENER": {
+     "ltp": 2000.0,
+     "iep": 2003.2,
+     "ieq": "7726",
+     "open": 2003.2
+    },
+    "BLUESTARCO": {
+     "ltp": 1689.6,
+     "iep": 1689.6,
+     "ieq": "300",
+     "open": 1689.6
+    },
+    "POLICYBZR": {
+     "ltp": 1243.5,
+     "iep": 1244.2,
+     "ieq": "1690",
+     "open": 1244.2
+    },
+    "RELIANCE": {
+     "ltp": 1235.5,
+     "iep": 1233.7,
+     "ieq": "51182",
+     "open": 1233.7
+    },
+    "ONGC": {
+     "ltp": 216.87,
+     "iep": 216.5,
+     "ieq": "14548",
+     "open": 216.5
+    },
+    "VMM": {
+     "ltp": 85.27,
+     "iep": 84.59,
+     "ieq": "36463",
+     "open": 84.59
+    }
+   }
+  },
+  {
+   "t": "09:09:58.175",
+   "what": "preopen_status",
+   "detail": {
+    "status": "PRE_OPEN_END",
+    "updatedTime": "1797910798011"
+   }
+  },
+  {
+   "t": "09:12:00.000",
+   "what": "preopen_09:12:00",
+   "detail": {
+    "NSE_FO|58992": {
+     "ltp": 11.0,
+     "iep": null,
+     "open": 11.0,
+     "ask": [
+      [
+       11.05,
+       71475
+      ],
+      [
+       11.09,
+       142950
+      ],
+      [
+       11.11,
+       71475
+      ],
+      [
+       11.12,
+       71475
+      ],
+      [
+       11.13,
+       71475
+      ]
+     ],
+     "bid": [
+      [
+       10.9,
+       71475
+      ],
+      [
+       10.88,
+       71475
+      ]
+     ]
+    },
+    "NSE_EQ|INE669E01016": {
+     "ltp": 10.99,
+     "iep": null,
+     "open": 10.99,
+     "ask": [
+      [
+       10.99,
+       200264
+      ],
+      [
+       11.0,
+       86084
+      ],
+      [
+       11.01,
+       26562
+      ],
+      [
+       11.02,
+       958
+      ],
+      [
+       11.03,
+       30869
+      ]
+     ],
+     "bid": [
+      [
+       10.98,
+       19110
+      ],
+      [
+       10.97,
+       760520
+      ],
+      [
+       10.96,
+       94071
+      ],
+      [
+       10.95,
+       94308
+      ],
+      [
+       10.94,
+       8181
+      ]
+     ]
+    },
+    "VEDL": {
+     "ltp": 224.39,
+     "iep": null,
+     "ieq": null,
+     "open": 224.39
+    },
+    "MAXHEALTH": {
+     "ltp": 1135.5,
+     "iep": null,
+     "ieq": null,
+     "open": 1135.5
+    },
+    "VBL": {
+     "ltp": 425.75,
+     "iep": null,
+     "ieq": null,
+     "open": 425.75
+    },
+    "TATASTEEL": {
+     "ltp": 161.13,
+     "iep": null,
+     "ieq": null,
+     "open": 161.13
+    },
+    "PREMIERENE": {
+     "ltp": 697.15,
+     "iep": null,
+     "ieq": null,
+     "open": 697.15
+    },
+    "GODFRYPHLP": {
+     "ltp": 1620.0,
+     "iep": null,
+     "ieq": null,
+     "open": 1620.0
+    },
+    "WAAREEENER": {
+     "ltp": 2001.0,
+     "iep": null,
+     "ieq": null,
+     "open": 2001.0
+    },
+    "BLUESTARCO": {
+     "ltp": 1689.6,
+     "iep": null,
+     "ieq": null,
+     "open": 1689.6
+    },
+    "POLICYBZR": {
+     "ltp": 1243.5,
+     "iep": null,
+     "ieq": null,
+     "open": 1243.5
+    },
+    "RELIANCE": {
+     "ltp": 1234.6,
+     "iep": null,
+     "ieq": null,
+     "open": 1234.6
+    },
+    "ONGC": {
+     "ltp": 216.5,
+     "iep": null,
+     "ieq": null,
+     "open": 216.5
+    },
+    "VMM": {
+     "ltp": 84.65,
+     "iep": null,
+     "ieq": null,
+     "open": 84.65
+    }
+   }
+  },
+  {
+   "t": "09:15:01.000",
+   "what": "auction",
+   "detail": {
+    "VI_open": 10.99,
+    "VI_auction_traded": true,
+    "B_limit": 11.08,
+    "B_filled": false,
+    "A_future_sold": 10.96,
+    "A_future_auction_traded": false,
+    "A_feed_open_field": 11.0
+   }
+  },
+  {
+   "t": "09:15:01.000",
+   "what": "fill",
+   "detail": {
+    "leg": "A-sell",
+    "price": 10.96,
+    "qty": 71475,
+    "symbol": "IDEA FUT 29 DEC 26",
+    "bought_on": "2026-12-21",
+    "how": "NO trade in the pre-open auction (last trade 21 Dec 15:44), so the market sell fills at 09:15:00 against the best bids [(10.96, 142950), (10.95, 71475), (10.91, 214425)]"
+   }
+  },
+  {
+   "t": "09:15:01.000",
+   "what": "fill",
+   "detail": {
+    "leg": "B-none",
+    "open": 10.99,
+    "limit": 11.08
+   }
+  },
+  {
+   "t": "09:15:01.366",
+   "what": "cancel_sent",
+   "detail": {
+    "label": "B-limit-short",
+    "order_id": "261222090005572",
+    "status": "success",
+    "ms": 366
+   }
+  },
+  {
+   "t": "09:20:00.000",
+   "what": "c_opens",
+   "detail": {
+    "IDEA": {
+     "open": 10.99,
+     "prev": 10.97,
+     "limit": 11.19,
+     "picked": false
+    },
+    "VEDL": {
+     "open": 224.39,
+     "prev": 225.25,
+     "limit": 229.76,
+     "picked": false
+    },
+    "VMM": {
+     "open": 84.65,
+     "prev": 85.27,
+     "limit": 86.98,
+     "picked": false
+    },
+    "POLICYBZR": {
+     "open": 1243.5,
+     "prev": 1243.5,
+     "limit": 1268.4,
+     "picked": false
+    },
+    "RELIANCE": {
+     "open": 1234.6,
+     "prev": 1235.5,
+     "limit": 1260.3,
+     "picked": false
+    },
+    "PREMIERENE": {
+     "open": 697.15,
+     "prev": 693.2,
+     "limit": 707.1,
+     "picked": false
+    },
+    "ONGC": {
+     "open": 216.5,
+     "prev": 216.87,
+     "limit": 221.21,
+     "picked": false
+    },
+    "WAAREEENER": {
+     "open": 2001.0,
+     "prev": 2000.0,
+     "limit": 2040.0,
+     "picked": false
+    },
+    "MAXHEALTH": {
+     "open": 1135.5,
+     "prev": 1136.5,
+     "limit": 1159.3,
+     "picked": false
+    },
+    "VBL": {
+     "open": 425.75,
+     "prev": 428.0,
+     "limit": 436.6,
+     "picked": false
+    },
+    "TATASTEEL": {
+     "open": 161.13,
+     "prev": 160.91,
+     "limit": 164.13,
+     "picked": false
+    },
+    "BLUESTARCO": {
+     "open": 1689.6,
+     "prev": 1689.6,
+     "limit": 1723.4,
+     "picked": false
+    },
+    "GODFRYPHLP": {
+     "open": 1620.0,
+     "prev": 1629.9,
+     "limit": 1662.5,
+     "picked": false
+    }
+   }
+  },
+  {
+   "t": "09:20:02.062",
+   "what": "feed",
+   "detail": "closed (None, None)"
+  },
+  {
+   "t": "09:20:02.219",
+   "what": "feed_stats",
+   "detail": {
+    "messages": 8308
+   }
+  }
+ ]
+}
