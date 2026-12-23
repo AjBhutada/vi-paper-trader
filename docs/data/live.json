@@ -2,10 +2,10 @@
  "plans": {
   "A": {
    "start": 500000,
-   "now": 503237,
-   "pnl": 3237,
-   "ret_pct": 0.65,
-   "trades": 20,
+   "now": 499134,
+   "pnl": -866,
+   "ret_pct": -0.17,
+   "trades": 21,
    "wins": 7,
    "vs_paper_rs": -20002,
    "missed": 0
@@ -37,9 +37,9 @@
  },
  "start_c": "2026-11-25",
  "combined": {
-  "now": 1450258,
-  "pnl": -49742,
-  "ret_pct": -3.32
+  "now": 1446155,
+  "pnl": -53845,
+  "ret_pct": -3.59
  },
  "compare": [
   {
@@ -653,17 +653,23 @@
   {
    "plan": "A",
    "date": "2026-12-22",
-   "exit_date": "",
+   "exit_date": "2026-12-23",
    "qty": 72250,
    "instrument": "IDEA FUT 25 JAN 27",
    "side": "long",
    "entry_time": "15:22",
-   "exit_time": null,
+   "exit_time": "09:15",
    "entry_how": "limit 10.94 (1 paisa below 10.95) filled when it traded at 10.93",
-   "exit_how": null,
+   "exit_how": "auction price (traded in the pre-open auction at 09:08:53)",
    "shadow_entry": 10.94,
-   "shadow_exit": null,
-   "orders": "buy: sent 15:20:00 (897 ms) ✓"
+   "shadow_exit": 10.89,
+   "orders": "buy: sent 15:20:00 (897 ms) ✓; sell: ERROR 09:00:05: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ",
+   "shadow_net": -4103,
+   "shadow_gross": -3612,
+   "shadow_charges": 491,
+   "paper_entry": 10.94,
+   "paper_qty": 72250,
+   "entry_gap_paise": 0.0
   }
  ],
  "curve": [
@@ -786,16 +792,14 @@
    "A": 503237,
    "B": 444618,
    "C": 502403
+  },
+  {
+   "date": "2026-12-23",
+   "A": 499134,
+   "B": 444618,
+   "C": 502403
   }
  ],
- "open": {
-  "date": "2026-12-22",
-  "qty": 72250,
-  "instrument": "IDEA FUT 25 JAN 27",
-  "entry": 10.94,
-  "entry_time": "15:22",
-  "side": "long",
-  "plan": "A"
- },
- "built": "2026-12-22 15:22"
+ "open": null,
+ "built": "2026-12-23 09:20"
 }
