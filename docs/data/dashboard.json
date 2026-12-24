@@ -1,22 +1,22 @@
 {
- "updated": "23 Dec 2026 18:05 IST",
+ "updated": "24 Dec 2026 12:40 IST",
  "start_date": "2026-11-23",
  "start_c": "2026-11-25",
  "plans": {
   "A": {
    "start": 500000,
-   "now": 519137,
-   "pnl": 19137,
-   "ret_pct": 3.83,
-   "trades": 21,
+   "now": 517202,
+   "pnl": 17202,
+   "ret_pct": 3.44,
+   "trades": 22,
    "wins": 10,
-   "win_pct": 47.6,
-   "avg_net_rs": 911,
-   "avg_net_bps": 10.9,
+   "win_pct": 45.5,
+   "avg_net_rs": 782,
+   "avg_net_bps": 9.3,
    "median_net_bps": -22.6,
    "best_rs": 26644,
    "worst_rs": -7640,
-   "max_dip_pct": -3.87
+   "max_dip_pct": -4.23
   },
   "B": {
    "start": 500000,
@@ -56,9 +56,9 @@
  },
  "combined": {
   "start": 1500000,
-  "now": 1460952,
-  "pnl": -39048,
-  "ret_pct": -2.6
+  "now": 1459017,
+  "pnl": -40983,
+  "ret_pct": -2.73
  },
  "plan_c": {
   "stocks": [
@@ -77,19 +77,9 @@
    "GODFRYPHLP"
   ],
   "rerank_due": "2027-05-25",
-  "last_c": "2026-12-23"
+  "last_c": "2026-12-24"
  },
- "open": {
-  "date": "2026-12-23",
-  "key": "NSE_FO|55020",
-  "symbol": "IDEA FUT 25 JAN 27",
-  "lot": 36125,
-  "lots": 2,
-  "qty": 72250,
-  "entry": 10.91,
-  "entry_time": "15:25:00",
-  "how": "limit 10.87 not filled by 15:25; market: tick best ask at 15:25:00 (ask 10.91 x 361,250)"
- },
+ "open": null,
  "days": [
   {
    "date": "2026-11-23",
@@ -846,6 +836,24 @@
    "net_bps": "-51.9",
    "equity_after": "519137",
    "note": "bought: limit 10.94 (1 paisa below 10.95) placed 15:20; filled 15:22:19 when it traded at 10.93; sold: auction open"
+  },
+  {
+   "plan": "A overnight",
+   "date": "2026-12-23",
+   "instrument": "IDEA FUT 25 JAN 27",
+   "side": "long",
+   "qty": "72250",
+   "entry_time": "15:25:00",
+   "entry": "10.91",
+   "exit_date": "2026-12-24",
+   "exit_time": "09:15",
+   "exit": "10.89",
+   "gross_rs": "-1445",
+   "charges_rs": "490",
+   "net_rs": "-1935",
+   "net_bps": "-24.5",
+   "equity_after": "517202",
+   "note": "bought: limit 10.87 not filled by 15:25; market: tick best ask at 15:25:00 (ask 10.91 x 361;250); sold: auction open"
   }
  ],
  "reference": {
@@ -948,12 +956,12 @@
   "plans": {
    "A": {
     "start": 500000,
-    "now": 499134,
-    "pnl": -866,
-    "ret_pct": -0.17,
-    "trades": 21,
+    "now": 492144,
+    "pnl": -7856,
+    "ret_pct": -1.57,
+    "trades": 22,
     "wins": 7,
-    "vs_paper_rs": -20002,
+    "vs_paper_rs": -25057,
     "missed": 0
    },
    "B": {
@@ -983,9 +991,9 @@
   },
   "start_c": "2026-11-25",
   "combined": {
-   "now": 1446155,
-   "pnl": -53845,
-   "ret_pct": -3.59
+   "now": 1439165,
+   "pnl": -60835,
+   "ret_pct": -4.06
   },
   "compare": [
    {
@@ -1624,20 +1632,27 @@
    {
     "plan": "A",
     "date": "2026-12-23",
-    "exit_date": "",
+    "exit_date": "2026-12-24",
     "qty": 72250,
     "instrument": "IDEA FUT 25 JAN 27",
     "side": "long",
     "entry_time": "15:25",
-    "exit_time": null,
+    "exit_time": "09:15",
     "entry_how": "limit 10.88 not filled by 15:25; market buy at the best ask",
-    "exit_how": null,
+    "exit_how": "NO trade in the pre-open auction (last trade 24 Dec 09:15), so the market sell fills at 09:15:00 against the best bids [(10.82, 252875), (10.8, 289000), (10.78, 289000)]",
     "shadow_entry": 10.91,
-    "shadow_exit": null,
-    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed,  \u2192 ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ",
+    "shadow_exit": 10.82,
+    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed,  \u2192 ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ; sell: ERROR 09:00:05: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+    "shadow_net": -6990,
+    "shadow_gross": -6502,
+    "shadow_charges": 488,
     "paper_entry": 10.91,
+    "paper_exit": 10.89,
+    "paper_net": -1935.0,
     "paper_qty": 72250,
-    "entry_gap_paise": 0.0
+    "diff_rs": -5055,
+    "entry_gap_paise": 0.0,
+    "exit_gap_paise": -7.0
    }
   ],
   "curve": [
@@ -1766,17 +1781,15 @@
     "A": 499134,
     "B": 444618,
     "C": 502403
+   },
+   {
+    "date": "2026-12-24",
+    "A": 492144,
+    "B": 444618,
+    "C": 502403
    }
   ],
-  "open": {
-   "date": "2026-12-23",
-   "qty": 72250,
-   "instrument": "IDEA FUT 25 JAN 27",
-   "entry": 10.91,
-   "entry_time": "15:25",
-   "side": "long",
-   "plan": "A"
-  },
-  "built": "2026-12-23 18:05"
+  "open": null,
+  "built": "2026-12-24 12:40"
  }
 }
