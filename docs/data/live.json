@@ -2,10 +2,10 @@
  "plans": {
   "A": {
    "start": 500000,
-   "now": 499134,
-   "pnl": -866,
-   "ret_pct": -0.17,
-   "trades": 21,
+   "now": 492144,
+   "pnl": -7856,
+   "ret_pct": -1.57,
+   "trades": 22,
    "wins": 7,
    "vs_paper_rs": -20002,
    "missed": 0
@@ -37,9 +37,9 @@
  },
  "start_c": "2026-11-25",
  "combined": {
-  "now": 1446155,
-  "pnl": -53845,
-  "ret_pct": -3.59
+  "now": 1439165,
+  "pnl": -60835,
+  "ret_pct": -4.06
  },
  "compare": [
   {
@@ -678,17 +678,23 @@
   {
    "plan": "A",
    "date": "2026-12-23",
-   "exit_date": "",
+   "exit_date": "2026-12-24",
    "qty": 72250,
    "instrument": "IDEA FUT 25 JAN 27",
    "side": "long",
    "entry_time": "15:25",
-   "exit_time": null,
+   "exit_time": "09:15",
    "entry_how": "limit 10.88 not filled by 15:25; market buy at the best ask",
-   "exit_how": null,
+   "exit_how": "NO trade in the pre-open auction (last trade 24 Dec 09:15), so the market sell fills at 09:15:00 against the best bids [(10.82, 252875), (10.8, 289000), (10.78, 289000)]",
    "shadow_entry": 10.91,
-   "shadow_exit": null,
-   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, "
+   "shadow_exit": 10.82,
+   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ; sell: ERROR 09:00:05: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+   "shadow_net": -6990,
+   "shadow_gross": -6502,
+   "shadow_charges": 488,
+   "paper_entry": 10.91,
+   "paper_qty": 72250,
+   "entry_gap_paise": 0.0
   }
  ],
  "curve": [
@@ -817,16 +823,14 @@
    "A": 499134,
    "B": 444618,
    "C": 502403
+  },
+  {
+   "date": "2026-12-24",
+   "A": 492144,
+   "B": 444618,
+   "C": 502403
   }
  ],
- "open": {
-  "date": "2026-12-23",
-  "qty": 72250,
-  "instrument": "IDEA FUT 25 JAN 27",
-  "entry": 10.91,
-  "entry_time": "15:25",
-  "side": "long",
-  "plan": "A"
- },
- "built": "2026-12-23 15:25"
+ "open": null,
+ "built": "2026-12-24 09:20"
 }
