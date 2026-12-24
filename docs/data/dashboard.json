@@ -1,5 +1,5 @@
 {
- "updated": "24 Dec 2026 13:35 IST",
+ "updated": "24 Dec 2026 16:05 IST",
  "start_date": "2026-11-23",
  "start_c": "2026-11-25",
  "plans": {
@@ -79,7 +79,17 @@
   "rerank_due": "2027-05-25",
   "last_c": "2026-12-24"
  },
- "open": null,
+ "open": {
+  "date": "2026-12-24",
+  "key": "NSE_FO|55020",
+  "symbol": "IDEA FUT 25 JAN 27",
+  "lot": 36125,
+  "lots": 2,
+  "qty": 72250,
+  "entry": 10.87,
+  "entry_time": "15:21:01",
+  "how": "limit 10.87 (1 paisa below 10.88) placed 15:20, filled 15:21:01 when it traded at 10.86"
+ },
  "days": [
   {
    "date": "2026-11-23",
@@ -360,6 +370,19 @@
    "equity_B": "447368",
    "equity_C": "494447",
    "total": "1460952",
+   "A_lots_overnight": "2",
+   "A_contract": "IDEA FUT 25 JAN 27",
+   "gap_pct": "-0.46",
+   "B_traded": "False",
+   "C_trades": "0",
+   "note": ""
+  },
+  {
+   "date": "2026-12-24",
+   "equity_A": "517202",
+   "equity_B": "447368",
+   "equity_C": "494447",
+   "total": "1459017",
    "A_lots_overnight": "2",
    "A_contract": "IDEA FUT 25 JAN 27",
    "gap_pct": "-0.46",
@@ -1653,6 +1676,24 @@
     "diff_rs": -5055,
     "entry_gap_paise": 0.0,
     "exit_gap_paise": -7.0
+   },
+   {
+    "plan": "A",
+    "date": "2026-12-24",
+    "exit_date": "",
+    "qty": 72250,
+    "instrument": "IDEA FUT 25 JAN 27",
+    "side": "long",
+    "entry_time": "15:25",
+    "exit_time": null,
+    "entry_how": "limit 10.86 not filled by 15:25; market buy at the best ask",
+    "exit_how": null,
+    "shadow_entry": 10.88,
+    "shadow_exit": null,
+    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu,  \u2192 ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+    "paper_entry": 10.87,
+    "paper_qty": 72250,
+    "entry_gap_paise": 1.0
    }
   ],
   "curve": [
@@ -1789,7 +1830,15 @@
     "C": 502403
    }
   ],
-  "open": null,
-  "built": "2026-12-24 13:35"
+  "open": {
+   "date": "2026-12-24",
+   "qty": 72250,
+   "instrument": "IDEA FUT 25 JAN 27",
+   "entry": 10.88,
+   "entry_time": "15:25",
+   "side": "long",
+   "plan": "A"
+  },
+  "built": "2026-12-24 16:05"
  }
 }
