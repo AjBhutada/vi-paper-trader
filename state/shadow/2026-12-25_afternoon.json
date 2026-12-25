@@ -1,0 +1,11 @@
+{
+ "day": "2026-12-25",
+ "part": "afternoon",
+ "events": [
+  {
+   "t": "15:05:31.223",
+   "what": "skip",
+   "detail": "2026-12-25 is not a trading day"
+  }
+ ]
+}
