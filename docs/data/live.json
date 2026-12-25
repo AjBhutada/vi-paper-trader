@@ -713,7 +713,10 @@
    "exit_how": null,
    "shadow_entry": 10.88,
    "shadow_exit": null,
-   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, "
+   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+   "paper_entry": 10.87,
+   "paper_qty": 72250,
+   "entry_gap_paise": 1.0
   }
  ],
  "curve": [
@@ -859,5 +862,5 @@
   "side": "long",
   "plan": "A"
  },
- "built": "2026-12-24 15:25"
+ "built": "2026-12-25 08:40"
 }
