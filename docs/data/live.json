@@ -2,11 +2,11 @@
  "plans": {
   "A": {
    "start": 500000,
-   "now": 492144,
-   "pnl": -7856,
-   "ret_pct": -1.57,
-   "trades": 22,
-   "wins": 7,
+   "now": 493099,
+   "pnl": -6901,
+   "ret_pct": -1.38,
+   "trades": 23,
+   "wins": 8,
    "vs_paper_rs": -25057,
    "missed": 0
   },
@@ -37,9 +37,9 @@
  },
  "start_c": "2026-11-25",
  "combined": {
-  "now": 1439165,
-  "pnl": -60835,
-  "ret_pct": -4.06
+  "now": 1440120,
+  "pnl": -59880,
+  "ret_pct": -3.99
  },
  "compare": [
   {
@@ -703,17 +703,20 @@
   {
    "plan": "A",
    "date": "2026-12-24",
-   "exit_date": "",
+   "exit_date": "2026-12-28",
    "qty": 72250,
    "instrument": "IDEA FUT 25 JAN 27",
    "side": "long",
    "entry_time": "15:25",
-   "exit_time": null,
+   "exit_time": "09:15",
    "entry_how": "limit 10.86 not filled by 15:25; market buy at the best ask",
-   "exit_how": null,
+   "exit_how": "auction price (traded in the pre-open auction at 09:09:32)",
    "shadow_entry": 10.88,
-   "shadow_exit": null,
-   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+   "shadow_exit": 10.9,
+   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ; sell: ERROR 09:00:05: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Mon, ",
+   "shadow_net": 955,
+   "shadow_gross": 1445,
+   "shadow_charges": 490,
    "paper_entry": 10.87,
    "paper_qty": 72250,
    "entry_gap_paise": 1.0
@@ -851,16 +854,14 @@
    "A": 492144,
    "B": 444618,
    "C": 502403
+  },
+  {
+   "date": "2026-12-28",
+   "A": 493099,
+   "B": 444618,
+   "C": 502403
   }
  ],
- "open": {
-  "date": "2026-12-24",
-  "qty": 72250,
-  "instrument": "IDEA FUT 25 JAN 27",
-  "entry": 10.88,
-  "entry_time": "15:25",
-  "side": "long",
-  "plan": "A"
- },
- "built": "2026-12-25 15:05"
+ "open": null,
+ "built": "2026-12-28 09:20"
 }
