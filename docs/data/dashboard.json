@@ -1,18 +1,18 @@
 {
- "updated": "29 Dec 2026 18:05 IST",
+ "updated": "30 Dec 2026 12:40 IST",
  "start_date": "2026-11-23",
  "start_c": "2026-11-25",
  "plans": {
   "A": {
    "start": 500000,
-   "now": 519838,
-   "pnl": 19838,
-   "ret_pct": 3.97,
-   "trades": 24,
-   "wins": 12,
-   "win_pct": 50.0,
-   "avg_net_rs": 827,
-   "avg_net_bps": 9.9,
+   "now": 525859,
+   "pnl": 25859,
+   "ret_pct": 5.17,
+   "trades": 25,
+   "wins": 13,
+   "win_pct": 52.0,
+   "avg_net_rs": 1034,
+   "avg_net_bps": 12.7,
    "median_net_bps": 2.4,
    "best_rs": 26644,
    "worst_rs": -7640,
@@ -56,9 +56,9 @@
  },
  "combined": {
   "start": 1500000,
-  "now": 1461653,
-  "pnl": -38347,
-  "ret_pct": -2.56
+  "now": 1467674,
+  "pnl": -32326,
+  "ret_pct": -2.16
  },
  "plan_c": {
   "stocks": [
@@ -77,19 +77,9 @@
    "GODFRYPHLP"
   ],
   "rerank_due": "2027-05-25",
-  "last_c": "2026-12-29"
+  "last_c": "2026-12-30"
  },
- "open": {
-  "date": "2026-12-29",
-  "key": "NSE_FO|55020",
-  "symbol": "IDEA FUT 25 JAN 27",
-  "lot": 36125,
-  "lots": 2,
-  "qty": 72250,
-  "entry": 10.58,
-  "entry_time": "15:25:03",
-  "how": "limit 10.53 not filled by 15:25; market: tick best ask at 15:25:03 (ask 10.58 x 180,625)"
- },
+ "open": null,
  "days": [
   {
    "date": "2026-11-23",
@@ -939,6 +929,24 @@
    "net_bps": "12.3",
    "equity_after": "519838",
    "note": "bought: limit 10.74 not filled by 15:25; market: tick best ask at 15:25:01 (ask 10.78 x 541;875); sold: auction open"
+  },
+  {
+   "plan": "A overnight",
+   "date": "2026-12-29",
+   "instrument": "IDEA FUT 25 JAN 27",
+   "side": "long",
+   "qty": "72250",
+   "entry_time": "15:25:03",
+   "entry": "10.58",
+   "exit_date": "2026-12-30",
+   "exit_time": "09:15",
+   "exit": "10.67",
+   "gross_rs": "6502",
+   "charges_rs": "481",
+   "net_rs": "6022",
+   "net_bps": "78.8",
+   "equity_after": "525859",
+   "note": "bought: limit 10.53 not filled by 15:25; market: tick best ask at 15:25:03 (ask 10.58 x 180;625); sold: auction open"
   }
  ],
  "reference": {
@@ -953,7 +961,7 @@
   "planc_5yr_compound_pct_per_year": 61.5,
   "_planc_note": "Plan C with the 2:2:1 rule: a fresh Rs 5 lakh in Jan-Nov 2026 with the last-12-months order -> +53%; about 5 trades a month; compounding from Jan 2022 about 61.5% a year (Rs 5 lakh -> Rs 51.9 lakh). The % is lower as the pot grows: each stock only takes so much money at the open. These use the final auction prices to choose stocks; the live bot must choose at 09:06:30."
  },
- "last_gap_pct": -0.47,
+ "last_gap_pct": 0.38,
  "rules": {
   "start_date": "2026-11-23",
   "underlying": "IDEA",
@@ -1041,11 +1049,11 @@
   "plans": {
    "A": {
     "start": 500000,
-    "now": 494058,
-    "pnl": -5942,
-    "ret_pct": -1.19,
-    "trades": 24,
-    "wins": 9,
+    "now": 500080,
+    "pnl": 80,
+    "ret_pct": 0.02,
+    "trades": 25,
+    "wins": 10,
     "vs_paper_rs": -25779,
     "missed": 0
    },
@@ -1076,9 +1084,9 @@
   },
   "start_c": "2026-11-25",
   "combined": {
-   "now": 1441079,
-   "pnl": -58921,
-   "ret_pct": -3.93
+   "now": 1447101,
+   "pnl": -52899,
+   "ret_pct": -3.53
   },
   "compare": [
    {
@@ -1792,20 +1800,27 @@
    {
     "plan": "A",
     "date": "2026-12-29",
-    "exit_date": "",
+    "exit_date": "2026-12-30",
     "qty": 72250,
     "instrument": "IDEA FUT 25 JAN 27",
     "side": "long",
     "entry_time": "15:25",
-    "exit_time": null,
+    "exit_time": "09:15",
     "entry_how": "limit 10.52 not filled by 15:25; market buy at the best ask",
-    "exit_how": null,
+    "exit_how": "auction price (traded in the pre-open auction at 09:09:22)",
     "shadow_entry": 10.58,
-    "shadow_exit": null,
-    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Tue,  \u2192 ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Tue, ",
+    "shadow_exit": 10.67,
+    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Tue,  \u2192 ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Tue, ; sell: ERROR 09:00:05: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ",
+    "shadow_net": 6022,
+    "shadow_gross": 6502,
+    "shadow_charges": 480,
     "paper_entry": 10.58,
+    "paper_exit": 10.67,
+    "paper_net": 6022.0,
     "paper_qty": 72250,
-    "entry_gap_paise": 0.0
+    "diff_rs": 0,
+    "entry_gap_paise": 0.0,
+    "exit_gap_paise": 0.0
    }
   ],
   "curve": [
@@ -1952,17 +1967,15 @@
     "A": 494058,
     "B": 444618,
     "C": 502403
+   },
+   {
+    "date": "2026-12-30",
+    "A": 500080,
+    "B": 444618,
+    "C": 502403
    }
   ],
-  "open": {
-   "date": "2026-12-29",
-   "qty": 72250,
-   "instrument": "IDEA FUT 25 JAN 27",
-   "entry": 10.58,
-   "entry_time": "15:25",
-   "side": "long",
-   "plan": "A"
-  },
-  "built": "2026-12-29 18:05"
+  "open": null,
+  "built": "2026-12-30 12:40"
  }
 }
