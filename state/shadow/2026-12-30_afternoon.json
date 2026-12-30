@@ -1,0 +1,67 @@
+{
+ "day": "2026-12-30",
+ "part": "afternoon",
+ "events": [
+  {
+   "t": "15:05:45.379",
+   "what": "feed",
+   "detail": "connected"
+  },
+  {
+   "t": "15:20:00.000",
+   "what": "plan",
+   "detail": {
+    "contract": "IDEA FUT 25 JAN 27",
+    "lot": 36125,
+    "lots": 3,
+    "equity_A": 525859,
+    "est_price": 9.99
+   }
+  },
+  {
+   "t": "15:20:00.639",
+   "what": "order_error",
+   "detail": {
+    "label": "A-buy-limit",
+    "request": {
+     "quantity": 108375,
+     "product": "D",
+     "validity": "DAY",
+     "price": 9.98,
+     "tag": "vi-shadow-A-buy-limi",
+     "instrument_token": "NSE_FO|55020",
+     "order_type": "LIMIT",
+     "transaction_type": "BUY",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "error": "(401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, 30 Dec 2026 09:50:00 GMT', 'Content-Type': 'application/json', 'Content-Length': '211', 'Connection': 'keep-alive', 'set-cookie': '__cf_bm=EdcOxC.04ERu59OGiMdv3cVavfLzSjNuEA3gbCO.s4A-1798624200.0590134-1.0.1.1-GOl8TnWM_4W6JNdafRCHl1SYxV3zp6BUZurbxW9deeMPYj_41V517zuWL5RCvFL_qnBXLqWxk._zFtWig8GnVIpibGM_QUcgp_XVkWd6umn3rf",
+    "ms": 639
+   }
+  },
+  {
+   "t": "15:20:05.843",
+   "what": "fill",
+   "detail": {
+    "leg": "A-buy",
+    "price": 9.98,
+    "qty": 108375,
+    "how": "limit 9.98 (1 paisa below 9.99) filled when it traded at 9.97"
+   }
+  },
+  {
+   "t": "15:20:08.075",
+   "what": "feed",
+   "detail": "closed (None, None)"
+  },
+  {
+   "t": "15:20:08.075",
+   "what": "feed_stats",
+   "detail": {
+    "messages": 1425
+   }
+  }
+ ]
+}
