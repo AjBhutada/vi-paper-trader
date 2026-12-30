@@ -768,8 +768,27 @@
    "shadow_gross": 6502,
    "shadow_charges": 480,
    "paper_entry": 10.58,
+   "paper_exit": 10.67,
+   "paper_net": 6022.0,
    "paper_qty": 72250,
-   "entry_gap_paise": 0.0
+   "diff_rs": 0,
+   "entry_gap_paise": 0.0,
+   "exit_gap_paise": 0.0
+  },
+  {
+   "plan": "A",
+   "date": "2026-12-30",
+   "exit_date": "",
+   "qty": 108375,
+   "instrument": "IDEA FUT 25 JAN 27",
+   "side": "long",
+   "entry_time": "15:20",
+   "exit_time": null,
+   "entry_how": "limit 9.98 (1 paisa below 9.99) filled when it traded at 9.97",
+   "exit_how": null,
+   "shadow_entry": 9.98,
+   "shadow_exit": null,
+   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, "
   }
  ],
  "curve": [
@@ -924,6 +943,14 @@
    "C": 502403
   }
  ],
- "open": null,
- "built": "2026-12-30 09:20"
+ "open": {
+  "date": "2026-12-30",
+  "qty": 108375,
+  "instrument": "IDEA FUT 25 JAN 27",
+  "entry": 9.98,
+  "entry_time": "15:20",
+  "side": "long",
+  "plan": "A"
+ },
+ "built": "2026-12-30 15:20"
 }
