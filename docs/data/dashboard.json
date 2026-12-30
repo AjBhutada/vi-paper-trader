@@ -1,5 +1,5 @@
 {
- "updated": "30 Dec 2026 13:35 IST",
+ "updated": "30 Dec 2026 16:05 IST",
  "start_date": "2026-11-23",
  "start_c": "2026-11-25",
  "plans": {
@@ -79,7 +79,17 @@
   "rerank_due": "2027-05-25",
   "last_c": "2026-12-30"
  },
- "open": null,
+ "open": {
+  "date": "2026-12-30",
+  "key": "NSE_FO|55020",
+  "symbol": "IDEA FUT 25 JAN 27",
+  "lot": 36125,
+  "lots": 3,
+  "qty": 108375,
+  "entry": 9.98,
+  "entry_time": "15:20:05",
+  "how": "limit 9.98 (1 paisa below 9.99) placed 15:20, filled 15:20:05 when it traded at 9.97"
+ },
  "days": [
   {
    "date": "2026-11-23",
@@ -402,6 +412,19 @@
    "A_lots_overnight": "2",
    "A_contract": "IDEA FUT 25 JAN 27",
    "gap_pct": "-0.47",
+   "B_traded": "False",
+   "C_trades": "0",
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "equity_A": "525859",
+   "equity_B": "447368",
+   "equity_C": "494447",
+   "total": "1467674",
+   "A_lots_overnight": "3",
+   "A_contract": "IDEA FUT 25 JAN 27",
+   "gap_pct": "0.38",
    "B_traded": "False",
    "C_trades": "0",
    "note": ""
@@ -1821,6 +1844,24 @@
     "diff_rs": 0,
     "entry_gap_paise": 0.0,
     "exit_gap_paise": 0.0
+   },
+   {
+    "plan": "A",
+    "date": "2026-12-30",
+    "exit_date": "",
+    "qty": 108375,
+    "instrument": "IDEA FUT 25 JAN 27",
+    "side": "long",
+    "entry_time": "15:20",
+    "exit_time": null,
+    "entry_how": "limit 9.98 (1 paisa below 9.99) filled when it traded at 9.97",
+    "exit_how": null,
+    "shadow_entry": 9.98,
+    "shadow_exit": null,
+    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ",
+    "paper_entry": 9.98,
+    "paper_qty": 108375,
+    "entry_gap_paise": 0.0
    }
   ],
   "curve": [
@@ -1975,7 +2016,15 @@
     "C": 502403
    }
   ],
-  "open": null,
-  "built": "2026-12-30 13:35"
+  "open": {
+   "date": "2026-12-30",
+   "qty": 108375,
+   "instrument": "IDEA FUT 25 JAN 27",
+   "entry": 9.98,
+   "entry_time": "15:20",
+   "side": "long",
+   "plan": "A"
+  },
+  "built": "2026-12-30 16:05"
  }
 }
