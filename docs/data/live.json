@@ -2,11 +2,11 @@
  "plans": {
   "A": {
    "start": 500000,
-   "now": 500080,
-   "pnl": 80,
-   "ret_pct": 0.02,
-   "trades": 25,
-   "wins": 10,
+   "now": 505923,
+   "pnl": 5923,
+   "ret_pct": 1.18,
+   "trades": 26,
+   "wins": 11,
    "vs_paper_rs": -25779,
    "missed": 0
   },
@@ -22,24 +22,25 @@
   },
   "C": {
    "start": 500000,
-   "now": 502403,
-   "pnl": 2403,
-   "ret_pct": 0.48,
-   "trades": 2,
+   "now": 478634,
+   "pnl": -21366,
+   "ret_pct": -4.27,
+   "trades": 3,
    "wins": 1,
    "vs_paper_rs": -1113,
    "missed": 1,
    "stocks_traded": [
     "GODFRYPHLP",
-    "POLICYBZR"
+    "POLICYBZR",
+    "VEDL"
    ]
   }
  },
  "start_c": "2026-11-25",
  "combined": {
-  "now": 1447101,
-  "pnl": -52899,
-  "ret_pct": -3.53
+  "now": 1429175,
+  "pnl": -70825,
+  "ret_pct": -4.72
  },
  "compare": [
   {
@@ -778,17 +779,40 @@
   {
    "plan": "A",
    "date": "2026-12-30",
-   "exit_date": "",
+   "exit_date": "2026-12-31",
    "qty": 108375,
    "instrument": "IDEA FUT 25 JAN 27",
    "side": "long",
    "entry_time": "15:20",
-   "exit_time": null,
+   "exit_time": "09:15",
    "entry_how": "limit 9.98 (1 paisa below 9.99) filled when it traded at 9.97",
-   "exit_how": null,
+   "exit_how": "auction price (traded in the pre-open auction at 09:09:45)",
    "shadow_entry": 9.98,
-   "shadow_exit": null,
-   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, "
+   "shadow_exit": 10.04,
+   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ; sell: ERROR 09:00:05: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+   "shadow_net": 5843,
+   "shadow_gross": 6502,
+   "shadow_charges": 659,
+   "paper_entry": 9.98,
+   "paper_qty": 108375,
+   "entry_gap_paise": 0.0
+  },
+  {
+   "plan": "C",
+   "date": "2026-12-31",
+   "exit_date": "2026-12-31",
+   "qty": 4459,
+   "instrument": "VEDL shares (MIS)",
+   "side": "short",
+   "entry_time": "09:15",
+   "exit_time": "09:20",
+   "exit_how": "market buy at the best asks at 09:20:00",
+   "shadow_entry": 222.0,
+   "shadow_exit": 227.2414,
+   "orders": "VEDL short: ERROR 09:06:30: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ; cover: ERROR 09:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ; the paper bot has not booked this morning yet",
+   "shadow_net": -23769,
+   "shadow_gross": -23371,
+   "shadow_charges": 398
   }
  ],
  "curve": [
@@ -941,16 +965,14 @@
    "A": 500080,
    "B": 444618,
    "C": 502403
+  },
+  {
+   "date": "2026-12-31",
+   "A": 505923,
+   "B": 444618,
+   "C": 478634
   }
  ],
- "open": {
-  "date": "2026-12-30",
-  "qty": 108375,
-  "instrument": "IDEA FUT 25 JAN 27",
-  "entry": 9.98,
-  "entry_time": "15:20",
-  "side": "long",
-  "plan": "A"
- },
- "built": "2026-12-30 15:20"
+ "open": null,
+ "built": "2026-12-31 09:20"
 }
