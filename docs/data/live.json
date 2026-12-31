@@ -27,7 +27,7 @@
    "ret_pct": -4.27,
    "trades": 3,
    "wins": 1,
-   "vs_paper_rs": -1113,
+   "vs_paper_rs": -1502,
    "missed": 1,
    "stocks_traded": [
     "GODFRYPHLP",
@@ -794,8 +794,27 @@
    "shadow_gross": 6502,
    "shadow_charges": 659,
    "paper_entry": 9.98,
+   "paper_exit": 10.04,
+   "paper_net": 5843.0,
    "paper_qty": 108375,
-   "entry_gap_paise": 0.0
+   "diff_rs": 0,
+   "entry_gap_paise": 0.0,
+   "exit_gap_paise": 0.0
+  },
+  {
+   "plan": "A",
+   "date": "2026-12-31",
+   "exit_date": "",
+   "qty": 108375,
+   "instrument": "IDEA FUT 25 JAN 27",
+   "side": "long",
+   "entry_time": "15:25",
+   "exit_time": null,
+   "entry_how": "limit 10.20 not filled by 15:25; market buy at the best ask",
+   "exit_how": null,
+   "shadow_entry": 10.25,
+   "shadow_exit": null,
+   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, "
   },
   {
    "plan": "C",
@@ -809,10 +828,17 @@
    "exit_how": "market buy at the best asks at 09:20:00",
    "shadow_entry": 222.0,
    "shadow_exit": 227.2414,
-   "orders": "VEDL short: ERROR 09:06:30: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ; cover: ERROR 09:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ; the paper bot has not booked this morning yet",
+   "orders": "VEDL short: ERROR 09:06:30: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ; cover: ERROR 09:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
    "shadow_net": -23769,
    "shadow_gross": -23371,
-   "shadow_charges": 398
+   "shadow_charges": 398,
+   "paper_entry": 222.0,
+   "paper_exit": 227.1601,
+   "paper_net": -23380.0,
+   "paper_qty": 4454,
+   "diff_rs": -389,
+   "entry_gap_paise": 0.0,
+   "exit_gap_paise": 8.13
   }
  ],
  "curve": [
@@ -973,6 +999,14 @@
    "C": 478634
   }
  ],
- "open": null,
- "built": "2026-12-31 09:20"
+ "open": {
+  "date": "2026-12-31",
+  "qty": 108375,
+  "instrument": "IDEA FUT 25 JAN 27",
+  "entry": 10.25,
+  "entry_time": "15:25",
+  "side": "long",
+  "plan": "A"
+ },
+ "built": "2026-12-31 15:25"
 }
