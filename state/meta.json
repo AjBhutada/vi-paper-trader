@@ -6,10 +6,20 @@
   "C": 471067.6349876424
  },
  "last_morning": "2026-12-31",
- "last_evening": "2026-12-30",
- "open": null,
+ "last_evening": "2026-12-31",
+ "open": {
+  "date": "2026-12-31",
+  "key": "NSE_FO|55020",
+  "symbol": "IDEA FUT 25 JAN 27",
+  "lot": 36125,
+  "lots": 3,
+  "qty": 108375,
+  "entry": 10.25,
+  "entry_time": "15:25:00",
+  "how": "limit 10.20 not filled by 15:25; market: tick best ask at 15:25:00 (ask 10.25 x 614,125)"
+ },
  "alerted": {},
- "last_run": "2026-12-31T13:35+05:30",
+ "last_run": "2026-12-31T16:05+05:30",
  "holidays": {
   "fetched": "2026-11-23",
   "days": [
