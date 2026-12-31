@@ -1,19 +1,19 @@
 {
- "updated": "30 Dec 2026 18:05 IST",
+ "updated": "31 Dec 2026 12:40 IST",
  "start_date": "2026-11-23",
  "start_c": "2026-11-25",
  "plans": {
   "A": {
    "start": 500000,
-   "now": 525859,
-   "pnl": 25859,
-   "ret_pct": 5.17,
-   "trades": 25,
-   "wins": 13,
-   "win_pct": 52.0,
-   "avg_net_rs": 1034,
-   "avg_net_bps": 12.7,
-   "median_net_bps": 2.4,
+   "now": 531703,
+   "pnl": 31703,
+   "ret_pct": 6.34,
+   "trades": 26,
+   "wins": 14,
+   "win_pct": 53.8,
+   "avg_net_rs": 1219,
+   "avg_net_bps": 14.3,
+   "median_net_bps": 11.6,
    "best_rs": 26644,
    "worst_rs": -7640,
    "max_dip_pct": -4.23
@@ -35,30 +35,31 @@
   },
   "C": {
    "start": 500000,
-   "now": 494447,
-   "pnl": -5553,
-   "ret_pct": -1.11,
-   "trades": 3,
+   "now": 471068,
+   "pnl": -28932,
+   "ret_pct": -5.79,
+   "trades": 4,
    "wins": 1,
-   "win_pct": 33.3,
-   "avg_net_rs": -1851,
-   "avg_net_bps": -50.6,
+   "win_pct": 25.0,
+   "avg_net_rs": -7233,
+   "avg_net_bps": -97.1,
    "median_net_bps": -90.1,
    "best_rs": 7420,
-   "worst_rs": -9069,
-   "max_dip_pct": -2.56,
+   "worst_rs": -23380,
+   "max_dip_pct": -7.16,
    "stocks_traded": [
     "GODFRYPHLP",
     "IDEA",
-    "POLICYBZR"
+    "POLICYBZR",
+    "VEDL"
    ]
   }
  },
  "combined": {
   "start": 1500000,
-  "now": 1467674,
-  "pnl": -32326,
-  "ret_pct": -2.16
+  "now": 1450138,
+  "pnl": -49862,
+  "ret_pct": -3.32
  },
  "plan_c": {
   "stocks": [
@@ -77,19 +78,9 @@
    "GODFRYPHLP"
   ],
   "rerank_due": "2027-05-25",
-  "last_c": "2026-12-30"
+  "last_c": "2026-12-31"
  },
- "open": {
-  "date": "2026-12-30",
-  "key": "NSE_FO|55020",
-  "symbol": "IDEA FUT 25 JAN 27",
-  "lot": 36125,
-  "lots": 3,
-  "qty": 108375,
-  "entry": 9.98,
-  "entry_time": "15:20:05",
-  "how": "limit 9.98 (1 paisa below 9.99) placed 15:20, filled 15:20:05 when it traded at 9.97"
- },
+ "open": null,
  "days": [
   {
    "date": "2026-11-23",
@@ -970,6 +961,42 @@
    "net_bps": "78.8",
    "equity_after": "525859",
    "note": "bought: limit 10.53 not filled by 15:25; market: tick best ask at 15:25:03 (ask 10.58 x 180;625); sold: auction open"
+  },
+  {
+   "plan": "A overnight",
+   "date": "2026-12-30",
+   "instrument": "IDEA FUT 25 JAN 27",
+   "side": "long",
+   "qty": "108375",
+   "entry_time": "15:20:05",
+   "entry": "9.98",
+   "exit_date": "2026-12-31",
+   "exit_time": "09:15",
+   "exit": "10.04",
+   "gross_rs": "6502",
+   "charges_rs": "659",
+   "net_rs": "5843",
+   "net_bps": "54.0",
+   "equity_after": "531703",
+   "note": "bought: limit 9.98 (1 paisa below 9.99) placed 15:20; filled 15:20:05 when it traded at 9.97; sold: auction open"
+  },
+  {
+   "plan": "C gap-up basket",
+   "date": "2026-12-31",
+   "instrument": "VEDL shares (MIS)",
+   "side": "short",
+   "qty": "4454",
+   "entry_time": "09:15",
+   "entry": "222.0",
+   "exit_date": "2026-12-31",
+   "exit_time": "09:20:00",
+   "exit": "227.1601",
+   "gross_rs": "-22983",
+   "charges_rs": "397",
+   "net_rs": "-23380",
+   "net_bps": "-236.4",
+   "equity_after": "471068",
+   "note": "priority 2 of 13; gap +2.12% (prev 217.39; limit 221.74; auction 222.0); size: 2x the account (2:2:1 rule); covered: tick best ask at 09:20:00 (ask 227.12 x 353); 813 beyond the visible depth priced one step (0.01) worse"
   }
  ],
  "reference": {
@@ -984,7 +1011,7 @@
   "planc_5yr_compound_pct_per_year": 61.5,
   "_planc_note": "Plan C with the 2:2:1 rule: a fresh Rs 5 lakh in Jan-Nov 2026 with the last-12-months order -> +53%; about 5 trades a month; compounding from Jan 2022 about 61.5% a year (Rs 5 lakh -> Rs 51.9 lakh). The % is lower as the pot grows: each stock only takes so much money at the open. These use the final auction prices to choose stocks; the live bot must choose at 09:06:30."
  },
- "last_gap_pct": 0.38,
+ "last_gap_pct": -0.2,
  "rules": {
   "start_date": "2026-11-23",
   "underlying": "IDEA",
@@ -1072,11 +1099,11 @@
   "plans": {
    "A": {
     "start": 500000,
-    "now": 500080,
-    "pnl": 80,
-    "ret_pct": 0.02,
-    "trades": 25,
-    "wins": 10,
+    "now": 505923,
+    "pnl": 5923,
+    "ret_pct": 1.18,
+    "trades": 26,
+    "wins": 11,
     "vs_paper_rs": -25779,
     "missed": 0
    },
@@ -1092,24 +1119,25 @@
    },
    "C": {
     "start": 500000,
-    "now": 502403,
-    "pnl": 2403,
-    "ret_pct": 0.48,
-    "trades": 2,
+    "now": 478634,
+    "pnl": -21366,
+    "ret_pct": -4.27,
+    "trades": 3,
     "wins": 1,
-    "vs_paper_rs": -1113,
+    "vs_paper_rs": -1502,
     "missed": 1,
     "stocks_traded": [
      "GODFRYPHLP",
-     "POLICYBZR"
+     "POLICYBZR",
+     "VEDL"
     ]
    }
   },
   "start_c": "2026-11-25",
   "combined": {
-   "now": 1447101,
-   "pnl": -52899,
-   "ret_pct": -3.53
+   "now": 1429175,
+   "pnl": -70825,
+   "ret_pct": -4.72
   },
   "compare": [
    {
@@ -1848,20 +1876,51 @@
    {
     "plan": "A",
     "date": "2026-12-30",
-    "exit_date": "",
+    "exit_date": "2026-12-31",
     "qty": 108375,
     "instrument": "IDEA FUT 25 JAN 27",
     "side": "long",
     "entry_time": "15:20",
-    "exit_time": null,
+    "exit_time": "09:15",
     "entry_how": "limit 9.98 (1 paisa below 9.99) filled when it traded at 9.97",
-    "exit_how": null,
+    "exit_how": "auction price (traded in the pre-open auction at 09:09:45)",
     "shadow_entry": 9.98,
-    "shadow_exit": null,
-    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ",
+    "shadow_exit": 10.04,
+    "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Wed, ; sell: ERROR 09:00:05: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+    "shadow_net": 5843,
+    "shadow_gross": 6502,
+    "shadow_charges": 659,
     "paper_entry": 9.98,
+    "paper_exit": 10.04,
+    "paper_net": 5843.0,
     "paper_qty": 108375,
-    "entry_gap_paise": 0.0
+    "diff_rs": 0,
+    "entry_gap_paise": 0.0,
+    "exit_gap_paise": 0.0
+   },
+   {
+    "plan": "C",
+    "date": "2026-12-31",
+    "exit_date": "2026-12-31",
+    "qty": 4459,
+    "instrument": "VEDL shares (MIS)",
+    "side": "short",
+    "entry_time": "09:15",
+    "exit_time": "09:20",
+    "exit_how": "market buy at the best asks at 09:20:00",
+    "shadow_entry": 222.0,
+    "shadow_exit": 227.2414,
+    "orders": "VEDL short: ERROR 09:06:30: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ; cover: ERROR 09:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Thu, ",
+    "shadow_net": -23769,
+    "shadow_gross": -23371,
+    "shadow_charges": 398,
+    "paper_entry": 222.0,
+    "paper_exit": 227.1601,
+    "paper_net": -23380.0,
+    "paper_qty": 4454,
+    "diff_rs": -389,
+    "entry_gap_paise": 0.0,
+    "exit_gap_paise": 8.13
    }
   ],
   "curve": [
@@ -2014,17 +2073,15 @@
     "A": 500080,
     "B": 444618,
     "C": 502403
+   },
+   {
+    "date": "2026-12-31",
+    "A": 505923,
+    "B": 444618,
+    "C": 478634
    }
   ],
-  "open": {
-   "date": "2026-12-30",
-   "qty": 108375,
-   "instrument": "IDEA FUT 25 JAN 27",
-   "entry": 9.98,
-   "entry_time": "15:20",
-   "side": "long",
-   "plan": "A"
-  },
-  "built": "2026-12-30 18:05"
+  "open": null,
+  "built": "2026-12-31 12:40"
  }
 }
