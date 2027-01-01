@@ -7,7 +7,7 @@
    "ret_pct": -1.12,
    "trades": 27,
    "wins": 11,
-   "vs_paper_rs": -25779,
+   "vs_paper_rs": -31195,
    "missed": 0
   },
   "B": {
@@ -819,8 +819,12 @@
    "shadow_gross": -10837,
    "shadow_charges": 667,
    "paper_entry": 10.25,
+   "paper_exit": 10.2,
+   "paper_net": -6088.0,
    "paper_qty": 108375,
-   "entry_gap_paise": 0.0
+   "diff_rs": -5416,
+   "entry_gap_paise": 0.0,
+   "exit_gap_paise": -5.0
   },
   {
    "plan": "C",
@@ -845,6 +849,21 @@
    "diff_rs": -389,
    "entry_gap_paise": 0.0,
    "exit_gap_paise": 8.13
+  },
+  {
+   "plan": "A",
+   "date": "2027-01-01",
+   "exit_date": "",
+   "qty": 108375,
+   "instrument": "IDEA FUT 25 JAN 27",
+   "side": "long",
+   "entry_time": "15:25",
+   "exit_time": null,
+   "entry_how": "limit 10.11 not filled by 15:25; market buy at the best ask",
+   "exit_how": null,
+   "shadow_entry": 10.13,
+   "shadow_exit": null,
+   "orders": "buy: ERROR 15:20:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Fri,  → ERROR 15:25:00: (401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Fri, "
   }
  ],
  "curve": [
@@ -1011,6 +1030,14 @@
    "C": 478634
   }
  ],
- "open": null,
- "built": "2027-01-01 09:20"
+ "open": {
+  "date": "2027-01-01",
+  "qty": 108375,
+  "instrument": "IDEA FUT 25 JAN 27",
+  "entry": 10.13,
+  "entry_time": "15:25",
+  "side": "long",
+  "plan": "A"
+ },
+ "built": "2027-01-01 15:25"
 }
