@@ -1,0 +1,120 @@
+{
+ "day": "2027-01-01",
+ "part": "afternoon",
+ "events": [
+  {
+   "t": "15:05:33.295",
+   "what": "feed",
+   "detail": "connected"
+  },
+  {
+   "t": "15:20:00.000",
+   "what": "plan",
+   "detail": {
+    "contract": "IDEA FUT 25 JAN 27",
+    "lot": 36125,
+    "lots": 3,
+    "equity_A": 525614,
+    "est_price": 10.12
+   }
+  },
+  {
+   "t": "15:20:00.370",
+   "what": "order_error",
+   "detail": {
+    "label": "A-buy-limit",
+    "request": {
+     "quantity": 108375,
+     "product": "D",
+     "validity": "DAY",
+     "price": 10.11,
+     "tag": "vi-shadow-A-buy-limi",
+     "instrument_token": "NSE_FO|55020",
+     "order_type": "LIMIT",
+     "transaction_type": "BUY",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "error": "(401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Fri, 01 Jan 2027 09:50:00 GMT', 'Content-Type': 'application/json', 'Content-Length': '211', 'Connection': 'keep-alive', 'set-cookie': '__cf_bm=VhYZygMeygmE9k2.IvkWxHqosiYOrF7fNb3WuGNmnmk-1798797000.1271694-1.0.1.1-E2LXRmVnSwBF11w0B483NlZebkLUTYLQyG1Ougw.lZ1akdw81X1BZ1K10hvF_aKPgWi9jm259VZzXElXR_BmZ0zessHYeSSwS84SiDwijCgpMM",
+    "ms": 370
+   }
+  },
+  {
+   "t": "15:25:00.107",
+   "what": "cancel_skipped",
+   "detail": {
+    "label": "A-buy-limit",
+    "order_id": null
+   }
+  },
+  {
+   "t": "15:25:00.107",
+   "what": "quote",
+   "detail": {
+    "leg": "A-buy",
+    "best_ask": [
+     [
+      10.13,
+      397375
+     ],
+     [
+      10.14,
+      578000
+     ],
+     [
+      10.15,
+      614125
+     ]
+    ],
+    "ltp": 10.13
+   }
+  },
+  {
+   "t": "15:25:00.341",
+   "what": "order_error",
+   "detail": {
+    "label": "A-buy",
+    "request": {
+     "quantity": 108375,
+     "product": "D",
+     "validity": "DAY",
+     "price": 0.0,
+     "tag": "vi-shadow-A-buy",
+     "instrument_token": "NSE_FO|55020",
+     "order_type": "MARKET",
+     "transaction_type": "BUY",
+     "disclosed_quantity": 0,
+     "trigger_price": 0.0,
+     "is_amo": false,
+     "slice": false
+    },
+    "error": "(401)\nReason: Unauthorized\nHTTP response headers: HTTPHeaderDict({'Date': 'Fri, 01 Jan 2027 09:55:00 GMT', 'Content-Type': 'application/json', 'Content-Length': '211', 'Connection': 'keep-alive', 'set-cookie': '__cf_bm=OL6zy_PPKe7xvzzfn4EXvz8tiLVMzwyGnBZ.BvaYWAE-1798797300.1128666-1.0.1.1-XiHJfclYLV46FVTky5GOIu3aRNTYw3Kid8SE9QG7SV138_gssYQ2AgBkDGg8hzBAz0oDYs0aR81HkKMwV7ikq2ricngXpd7qB_DpWtPsx89vmu",
+    "ms": 233
+   }
+  },
+  {
+   "t": "15:25:00.341",
+   "what": "fill",
+   "detail": {
+    "leg": "A-buy",
+    "price": 10.13,
+    "qty": 108375,
+    "how": "limit 10.11 not filled by 15:25; market buy at the best ask"
+   }
+  },
+  {
+   "t": "15:25:02.589",
+   "what": "feed",
+   "detail": "closed (None, None)"
+  },
+  {
+   "t": "15:25:02.589",
+   "what": "feed_stats",
+   "detail": {
+    "messages": 122
+   }
+  }
+ ]
+}
